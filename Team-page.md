@@ -16,6 +16,7 @@ Each student come from different neighborhood in Jerusalem, and studied at diffe
 We have a combination of religious and nonreligious people, and the age range is 25-28.
 
 ## Client
+Organisation's contact: Tomer Halperin.
 
 ### Other stakeholders in the project
 - Course team

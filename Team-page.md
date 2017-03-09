@@ -3,8 +3,8 @@
 ## Team Members
 <a href="https://github.com/benhuri">
 <img src="https://avatars2.githubusercontent.com/u/26055759?v=3&s=460" alt="Ben Huri" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
+<a href="https://github.com/Kfirco12">
+<img src="https://avatars0.githubusercontent.com/u/26055757?v=3&s=460" alt="Kfir Cohen" width="100" height="100">
 <a href="https://github.com/matanankona">
 <img src="https://avatars2.githubusercontent.com/u/26055763?v=3&s=460" alt="Matan Ankona" width="100" height="100">
 <a href="https://github.com/dudihakakyan">

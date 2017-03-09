@@ -9,8 +9,8 @@
 <img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
 <a href="https://github.com/schacon">
 <img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<a href="https://github.com/matanankona">
+<img src="https://avatars0.githubusercontent.com/u/26055763?v=3&u=843fc1465c4015f11841c8ef56969a3e6192f5a9&s=400" alt="matanankona" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
 We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...

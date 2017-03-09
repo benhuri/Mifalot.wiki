@@ -19,16 +19,20 @@ We have a combination of religious and nonreligious people, and the age range is
 Organisation's contact: Tomer Halperin.
 
 ### Other stakeholders in the project
-- Course team
+- None
 
 ## Team Values
 
-0. A
-0. B
-0. C
+1. Perfectionism - Our main goal is developing appropriate app, that would be easy to use, and with perfect design.
+2. Responsibility - Any task would be finished until the deadline, as part of good scheduling.
+3. Communication - Good communication with the organisation's contact, so we could meet their requirements.
+
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+Ben Huri - benhuri305@gmail.com
+Dudi Hakakyan - dudihakakyan@gmail.com
+Matan Ankona - ankonamatan@gmail.com
+Kfir Cohen - kfirco12@gmail.com
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 

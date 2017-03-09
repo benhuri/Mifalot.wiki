@@ -11,7 +11,7 @@
 <img src="https://avatars1.githubusercontent.com/u/26055882?v=3&s=460" alt="Dudi Hakakyan" width="100" height="100">
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 4 man, our age range is 28, Linus do not use Mac...
 
 ## Client
 

@@ -9,7 +9,6 @@
 <img src="https://avatars2.githubusercontent.com/u/26055763?v=3&s=460" alt="Matan Ankona" width="100" height="100">
 <a href="https://github.com/dudihakakyan">
 <img src="https://avatars1.githubusercontent.com/u/26055882?v=3&s=460" alt="Dudi Hakakyan" width="100" height="100">
-<sup>1</sup>
 
 ## Team Diversity
 We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...

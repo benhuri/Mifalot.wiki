@@ -34,10 +34,10 @@ We would use Visual studio code for programming and try to adjust our code to ma
 
 ## Risk Management:
 | # | Risks | Severity | Preventive response | Reduced Severity |
-| 1 |-----|:------:|:-----------------:|---------------:|
-| 2 | Application load | High | Periodic tests to demonstrate load | Low |
-| 3 | Deadline | High | 1.Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |Low|
-| 4 | Unsatisfied client | Low | 1.Make appointments every few weeks <br/> 2. Create prototype at every meeting | Low |
-| 5 | Requirements changes by the client | Medium |Modular programming with a lot of components | Low |
-| 6 | Lack of knowledge of develompent softwares | High |Picking the right develompment crew and make previous preperation | Medium |
-| 7 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|
+| --- |-----|:------:|:-----------------:|---------------:|
+| 1 | Application load | High | Periodic tests to demonstrate load | Low |
+| 2 | Deadline | High | 1.Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |Low|
+| 3 | Unsatisfied client | Low | 1.Make appointments every few weeks <br/> 2. Create prototype at every meeting | Low |
+| 4 | Requirements changes by the client | Medium |Modular programming with a lot of components | Low |
+| 5 | Lack of knowledge of develompent softwares | High |Picking the right develompment crew and make previous preperation | Medium |
+| 6 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|

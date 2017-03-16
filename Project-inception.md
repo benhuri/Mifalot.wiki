@@ -43,3 +43,4 @@ We would use Visual studio code for programming and try to adjust our code to ma
 | 6 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|
 
 ## Basic Architecture:
+![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)

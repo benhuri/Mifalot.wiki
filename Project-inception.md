@@ -42,5 +42,12 @@ We would use Visual studio code for programming and try to adjust our code to ma
 | 5 | Lack of knowledge of develompent softwares | High |Picking the right develompment crew and make previous preperation | Medium |
 | 6 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|
 
-## Basic Architecture:
+## Basic Architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)
+
+## Testing strategy
+Regression testing after every code change.<br/>
+Let random students check the app to see if it's easy to use after every completed step.<br/>
+Check the running complexity while the code programming, and avoid extreme cases. 
+
+

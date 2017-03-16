@@ -21,5 +21,15 @@ Steps:
 
 
 
-## Project Definition
+## First features
+The programming language would be typeScript with angular 2.<br/>
+We would use Visual studio code for programming and try to adjust our code to make it work with the company's database.<br/>We are going to develop a web app, and not an Android/Apple app at the beginning. 
+
+## Work steps:
+1. Meet company's contact and coordinate expectations.
+2. Determine costumer's requirements and goals.
+3. Determine team's roles and scheduling.
+4. Beginning of work and programming. Meet the contact (Tomer Halperin) every month to show progress.
+5. Get costumer's feedback and adjust work by it.
+
 

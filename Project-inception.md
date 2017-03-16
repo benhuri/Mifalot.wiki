@@ -41,3 +41,5 @@ We would use Visual studio code for programming and try to adjust our code to ma
 | 4 | Requirements changes by the client | Medium |Modular programming with a lot of components | Low |
 | 5 | Lack of knowledge of develompent softwares | High |Picking the right develompment crew and make previous preperation | Medium |
 | 6 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|
+
+## Basic Architecture:

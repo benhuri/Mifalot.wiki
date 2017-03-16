@@ -29,10 +29,11 @@ Organisation's contact: Tomer Halperin.
 
 
 ## Team Communication
-Ben Huri - benhuri305@gmail.com
-Dudi Hakakyan - dudihakakyan@gmail.com
-Matan Ankona - ankonamatan@gmail.com
-Kfir Cohen - kfirco12@gmail.com
+
+- Ben Huri - benhuri305@gmail.com
+- Dudi Hakakyan - dudihakakyan@gmail.com
+- Matan Ankona - ankonamatan@gmail.com
+- Kfir Cohen - kfirco12@gmail.com
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 

@@ -45,6 +45,9 @@ We would use Visual studio code for programming and try to adjust our code to ma
 ## Basic Architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)
 
+## Share Code
+We will share our app code through Github.
+
 ## Testing strategy
 Regression testing after every code change.<br/>
 Let random students check the app to see if it's easy to use after every completed step.<br/>

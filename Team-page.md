@@ -30,12 +30,14 @@ Organisation's contact: Tomer Halperin.
 
 ## Team Communication
 
+Check our [gitter channel](https://gitter.im/jce-il/Mifalot)
+
+
 - Ben Huri - benhuri305@gmail.com
 - Dudi Hakakyan - dudihakakyan@gmail.com
 - Matan Ankona - ankonamatan@gmail.com
 - Kfir Cohen - kfirco12@gmail.com
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
 
 <sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github

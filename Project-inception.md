@@ -50,11 +50,12 @@ We would use Visual studio code for programming and try to adjust our code to ma
 
 ### Tools
 
-Angular 2
+Angular2 IDE
 
 ### Deployment
 
 https://firebase.google.com/
+http://www.heroku.com/
 
 ### Version Control
 

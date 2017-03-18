@@ -48,6 +48,25 @@ We would use Visual studio code for programming and try to adjust our code to ma
 ## Basic Architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)
 
+## Development
+
+### Tools
+
+Angular 2
+
+### Deployment
+
+https://www.heroku.com/
+
+### Version Control
+
+This github repository
+
+### Coding Convention
+
+
+
+
 ## Code sharing
 We will share our app code through Github.
 

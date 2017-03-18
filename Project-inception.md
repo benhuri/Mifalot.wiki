@@ -57,17 +57,13 @@ Angular2 IDE
 https://firebase.google.com/ <br/>
 http://www.heroku.com/
 
-### Version Control
-
-This github repository
+### Code sharing 
+We will share our app code through this github repository.
 
 ### Coding Convention
 https://github.com/airbnb/javascript
 
 
-
-## Code sharing
-We will share our app code through Github.
 
 ## Testing strategy
 Regression testing after every code change.<br/>

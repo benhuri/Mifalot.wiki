@@ -35,7 +35,7 @@ We would use Visual studio code for programming and try to adjust our code to ma
 
 ## Risk Management:
 |  #  | Risk    | Probability | Severity | Weight  | Preventive response              |
-| ---- |- |:----------:|:----------:|:---------:| -------------------------------- |
+| ---- |----- |:----------:|:----------:|:---------:| -------------------------------- |
 | 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
 | 2 | Deadline         | 2 | 4| 8 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |
 | 3 | Unsatisfied client | 2 | 5 | 10 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting |

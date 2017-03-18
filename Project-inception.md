@@ -54,7 +54,7 @@ Angular 2
 
 ### Deployment
 
-https://www.heroku.com/
+https://firebase.google.com/
 
 ### Version Control
 

@@ -2,7 +2,7 @@
 
 ## Process
 
-Our main developing method is Agile:
+#### Our main developing method is Agile:
 - Customer satisfaction by early and continuous delivery of valuable software.
 - Generic code that open to changes at the future.
 - Meeting with the customer almost every month.
@@ -12,7 +12,7 @@ Our main developing method is Agile:
 - Best architectures, requirements, and designs emerge from self-organizing teams
 - Regularly, the team reflects on how to become more effective, and adjusts accordingly
 
-Steps:
+#### Steps:
 1. Understand the resources that are necessary to the project, and find how we can use them.
 1. Design the first app appearance, and the main features it should contain. We should be sure that the app is easy to use.
 2. Try to understand the company's database, and see how to connect our app to the database.

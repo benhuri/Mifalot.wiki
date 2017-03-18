@@ -32,15 +32,18 @@ We would use Visual studio code for programming and try to adjust our code to ma
 4. Beginning of work and programming. Meet the contact (Tomer Halperin) every month to show progress.
 5. Get costumer's feedback and adjust work by it.
 
+
 ## Risk Management:
-| # | Risks | Severity | Preventive response | Reduced Severity |
-| --- |-----|:------:|:-----------------:|---------------:|
-| 1 | Application load | High | Periodic tests to demonstrate load | Low |
-| 2 | Deadline | High | 1.Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |Low|
-| 3 | Unsatisfied client | Low | 1.Make appointments every few weeks <br/> 2. Create prototype at every meeting | Low |
-| 4 | Requirements changes by the client | Medium |Modular programming with a lot of components | Low |
-| 5 | Lack of knowledge of developments software | High |Picking the right developments crew and make previous preparation | Medium |
-| 6 | Requirements are not clear | Medium | Unclear requirements will be verify with the client |Low|
+|  #  | Risk    | Probability | Severity | Weight  | Preventive response              |
+| ---- |- |:----------:|:----------:|:---------:| -------------------------------- |
+| 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
+| 2 | Deadline         | 2 | 4| 8 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |
+| 3 | Unsatisfied client | 2 | 5 | 10 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting |
+| 4 | Requirements changes by the client | 1 | 3 | 3 | Modular programming with a lot of components | 
+| 5 | Lack of knowledge of developments software | 3 | 5 | 15 | 1. Picking the right developments crew and make previous preparation <br/> 2. Reading online materials and consultations with experienced people |
+| 6 | Unfamiliarity with the development environment | 3 | 3 | 9 | Reading online materials and consultations with experienced people |
+| 7 | Lower app performance as a result of operation updates | 2 | 2 | 8 | Pushing updates to the application and code improvement 
+
 
 ## Basic Architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)

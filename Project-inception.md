@@ -48,19 +48,17 @@ We would use Visual studio code for programming and try to adjust our code to ma
 ## Basic Architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)
 
-### Tools
+## Dvelopment tool
 
 Angular2 IDE
 
-### Deployment
+## Deployment
+We are going to deploy this project via [firebase](https://firebase.google.com/)
 
-https://firebase.google.com/ <br/>
-http://www.heroku.com/
-
-### Code sharing 
+## Code sharing 
 We will share our app code through this github repository.
 
-### Coding Convention
+## Coding Convention
 https://github.com/airbnb/javascript
 
 

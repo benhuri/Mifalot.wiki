@@ -50,10 +50,10 @@ We would use Visual studio code for programming and try to adjust our code to ma
 
 ## Dvelopment tool
 
-Angular2 IDE
+Angular2 IDE.
 
 ## Deployment
-We are going to deploy this project via [firebase](https://firebase.google.com/)
+We are going to deploy this project via [firebase](https://firebase.google.com/).
 
 ## Code sharing 
 We will share our app code through this github repository.

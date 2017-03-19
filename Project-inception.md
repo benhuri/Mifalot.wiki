@@ -64,10 +64,6 @@ Our application code will be shared through this github repository.
 
 
 ## Coding Convention
-https://github.com/airbnb/javascript
-
-
-## Coding Convention
 The application will be written with [Angular coding conventions](https://angular.io/styleguide#!#coding-conventions).
 
 

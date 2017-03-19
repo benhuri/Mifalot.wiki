@@ -26,7 +26,7 @@ Organisation's contact: Tomer Halperin.
 1. Perfectionism - Our main goal is developing appropriate app, that would be easy to use, and with perfect design.
 2. Responsibility - Any task would be finished until the deadline, as part of good scheduling.
 3. Communication - Good communication with the organisation's contact, so we could meet their requirements.
-4. Support - Every member of the group needs to support and help the other members to reach the project's goal.
+4. Support - Every member of the group needs to support and help the other members to reach the project's goals.
 
 
 ## Team Communication

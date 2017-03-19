@@ -64,7 +64,7 @@ Our application code will be shared through this github repository.
 
 
 ## Coding Convention
-The application will be written with [Angular coding conventions](https://angular.io/styleguide#!#coding-conventions).
+The application will be written with [Angular coding conventions](https://angular.io/styleguide#!#coding-conventions), for reducing the brittleness of the application.
 
 
 ## Version Control

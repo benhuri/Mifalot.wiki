@@ -34,7 +34,7 @@ We would use Visual studio code for programming and try to adjust our code to ma
 5. Get costumer's feedback and adjust work by it.
 
 
-## Risk Management:
+## Risk management:
 |  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive response              |
 | ---- |----- |:----------:|:----------:|:---------:| -------------------------------- |
 | 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
@@ -46,11 +46,11 @@ We would use Visual studio code for programming and try to adjust our code to ma
 | 7 | Lower app performance as a result of operation updates | 2 | 3 | 6 | Pushing updates to the application and code improvement 
 
 
-## Basic Architecture
+## Basic architecture
 ![Use case](https://github.com/dudihakakyan/Applications-Use-Cases/blob/master/Mifalot%20-%20UseCase.png)
 
 
-## Dvelopment tool
+## Dvelopment tools
 Angular2. <br/>
 Visual Studio Code IDE.
 
@@ -63,11 +63,11 @@ The project will be deployed and distribute via [firebase](https://firebase.goog
 Our application code will be shared through this github repository.
 
 
-## Coding Convention
+## Coding convention
 The application will be written with [Angular coding conventions](https://angular.io/styleguide#!#coding-conventions), for reducing the brittleness of the application.
 
 
-## Version Control
+## Version control
 Using a master and branches. Each megre will be test and verify for lack of collisions.
 
 

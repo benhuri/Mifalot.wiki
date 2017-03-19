@@ -51,14 +51,12 @@ We would use Visual studio code for programming and try to adjust our code to ma
 
 
 ## Dvelopment tool
-
-
 Angular2. <br/>
 Visual Studio Code IDE.
 
 
 ## Deployment
-The project will be deployed via [firebase](https://firebase.google.com/).
+The project will be deployed and distribute via [firebase](https://firebase.google.com/).
 
 
 ## Code sharing 
@@ -67,6 +65,14 @@ Our application code will be shared through this github repository.
 
 ## Coding Convention
 https://github.com/airbnb/javascript
+
+
+## Coding Convention
+The application will be written with [Angular coding conventions](https://angular.io/styleguide#!#coding-conventions).
+
+
+## Version Control
+Using a master and branches. Each megre will be test and verify for lack of collisions.
 
 
 ## Testing strategy

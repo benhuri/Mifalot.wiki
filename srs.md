@@ -2,10 +2,20 @@
 
 ### Prototype & Risk Status 
 
-###  [[SRS-Review-Summary]]
-
+### Project Information
+* Name: Project 'Mifalot'
+* Team
+  * Ben Huri
+  * Kfir Cohen 
+  * Dudi Hakakyan 
+  * Matan Ankona
+         
 ## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
+* [link](./se-proj03-srs-template.docx)
+
+## Related Documents: 
+* [Statement of Work](./se-proj03-srs-template.docx)
+* [Project Inception](https://github.com/benhuri/Mifalot/wiki/Project-inception)
 
 ## Introduction
 ### Goal

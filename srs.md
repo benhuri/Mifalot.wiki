@@ -10,35 +10,32 @@
   * Dudi Hakakyan 
   * Matan Ankona
          
-## Optional: SRS External Document: 
+## Optional: SRS External Document
 * [link](./se-proj03-srs-template.docx)
 
-## Related Documents: 
+## Related Documents
 * [Statement of Work](./se-proj03-srs-template.docx)
 * [Project Inception](https://github.com/benhuri/Mifalot/wiki/Project-inception)
 
-## Introduction
-### Goal
-### Scope
-### Glossary
-### Overview
+## Table of Contents 
+* [Introduction]()
+  * [Goal]()
+  * [Scope]()
+  * [Glossary]()
+  * [Overview]()
 
-## Use cases
-### Actor & Stakeholer Table
+* [Use cases]()
+  * [Actor & Stakeholder Table]()
+  * [Main Use-case Diagrams]()
+  * [Use-case 1]()
+  * [Use-case 2]()
 
-### Main Use-case Diagram
+* [User Stories]()
+* [Other / Non-functional Requirements]()
+  * [Hardware Requirements]()
+  * [Software Requirements]()
+  * [Additional Requirements]()
 
-### UC1
-
-### UC2
-
-## User Stories
-
-## Other / Non-functioanl Requirements
-### Environmental Requirements
-### Hardware Requirements
-### Additional Requirements
-
-## User Interface Prototype
+* [User Interface Prototype]()
 
 ## Requirements Table (optional)

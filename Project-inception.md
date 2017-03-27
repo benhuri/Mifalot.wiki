@@ -21,6 +21,26 @@
 4. Start writing the first code of the app, and make sure it stays generic.  
 
 
+### Main assignments:
+
+Requirements- Meeting the client (organisation's contact) and decide about the main goals of the application. Write summary document which include the main topic of the meeting. **Estimated Duration: 1 week.**
+
+Prototype- This step includes producing a prototype, afterwards a meeting with the client so we can be sure we satisfied his demands. **Estimated Duration: 2 week**.
+
+Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines for each task. **Estimated Duration: 2 weeks.**
+
+Implementation- This step will be divided to 2-3 sprints, while in the end of a sprint we have a working application. Every sprint starts by creating tasks and dividing them among the staff members, continues by working on the task and testing the application, and is ended with a meeting with the client (if necessary). **Estimated Duration: 6 weeks.**
+
+Testings - This step includes testing the application, perhaps also letting people to try it. **Estimated Duration: 1-2 weeks.**
+
+Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new testings. **Estimated Duration: 1-2 weeks.**
+
+During each step, we make tests.
+There might be some unexpected meetings with the client.
+Updates will be added to the common calendar and to the following table.
+The time that we estimate for finishing the project is shorter than the time that we got for it.
+
+
 ## First features:
 The programming language would be typeScript with angular 2.<br/>
 We would use Visual studio code for programming and try to adjust our code to make it work with the company's database.<br/>We are going to develop a web app, and not an Android/Apple app at the beginning. 

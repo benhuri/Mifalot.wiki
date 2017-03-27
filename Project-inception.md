@@ -29,16 +29,15 @@ Prototype- This step includes producing a prototype, afterwards a meeting with t
 
 Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines for each task. **Estimated Duration: 2 weeks.**
 
-Implementation- This step will be divided to 2-3 sprints, while in the end of a sprint we have a working application. Every sprint starts by creating tasks and dividing them among the staff members, continues by working on the task and testing the application, and is ended with a meeting with the client (if necessary). **Estimated Duration: 6 weeks.**
+Implementation- This step will be divided into 2-3 sprints, while we should achieve great result at the end of each sprint. Every sprint starts by creating tasks and impose them to any staff members, while testing the app after every while. Meet the client at the end of the process, and try to contact him at the end of each sprint. **Estimated Duration: 6 weeks.**
 
-Testings - This step includes testing the application, perhaps also letting people to try it. **Estimated Duration: 1-2 weeks.**
+Testings - This step includes application testing, includes other students' testing. **Estimated Duration: 1-2 weeks.**
 
 Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new testings. **Estimated Duration: 1-2 weeks.**
 
 During each step, we make tests.
 There might be some unexpected meetings with the client.
-Updates will be added to the common calendar and to the following table.
-The time that we estimate for finishing the project is shorter than the time that we got for it.
+The estimated time for finishing the project is by June 2017.
 
 
 ## First features:

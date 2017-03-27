@@ -18,7 +18,10 @@
 1. Design the first app appearance, and the main features it should contain. We should be sure that the app is easy to use.
 2. Try to understand the company's database, and see how to connect our app to the database.
 3. Write the beginning API for the app.
-4. Start writing the first code of the app, and make sure it stays generic.  
+4. Start writing the first code of the app, and make sure it stays generic.
+5. Test application performance and make sure it is east to use.
+6. Make sure that the client is satisfied, so that the application match his expectations.
+7. Let the client and the users try to work with the application so we can find leaks and problems.   
 
 
 ### Main assignments:

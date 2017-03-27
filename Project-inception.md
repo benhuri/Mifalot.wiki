@@ -21,7 +21,7 @@
 4. Start writing the first code of the app, and make sure it stays generic.
 5. Test application performance and make sure it is easy to use.
 6. Make sure that the client is satisfied, so that the application match his expectations.
-7. Let the client and small group of testing users try to work with the application, so we can find leaks and problems.   
+7. Let small group of testing users try to work with the application, so we can find leaks and problems.   
 
 
 ### Main assignments:
@@ -60,7 +60,7 @@ We would use Visual studio code for programming and try to adjust our code to ma
 |  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive response              |
 | ---- |----- |:----------:|:----------:|:---------:| -------------------------------- |
 | 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
-| 2 | Deadline         | 2 | 5 | 10 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |
+| 2 | Going off schedule | 2 | 5 | 10 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |
 | 3 | Unsatisfied client | 2 | 5 | 10 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting |
 | 4 | Requirements changes by the client | 5 | 4 | 20 | Modular programming with a lot of components | 
 | 5 | Lack of knowledge of developments software | 3 | 5 | 15 | 1. Picking the right developments crew and make previous preparation <br/> 2. Reading online materials and consultations with experienced people |

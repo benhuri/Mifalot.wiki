@@ -11,12 +11,12 @@
 <img src="https://avatars1.githubusercontent.com/u/26055882?v=3&s=460" alt="Dudi Hakakyan" width="100" height="100">
 
 ## Team Diversity
-Our team contains 4 young Jerusalem students.
-Each student come from different neighborhood in Jerusalem, and studied at different high school.
-We have a combination of religious and nonreligious people, and the age range is 25-28.
-Part of the team mates are used to be young musicians, while the others took part in football young teams.
-There are team members who used to command teams in I.D.F, while one was a "kashrut" supervisor, and one decided to continue his studying as a practical Engineer.
-There are team members that are in a long relationship (more than 4 years), and team members who are single.
+Our team contains 4 young Jerusalem students.<br/>
+Each student come from different neighborhood in Jerusalem, and studied at different high school.<br/>
+We have a combination of religious and nonreligious people, and the age range is 25-28.<br/>
+Part of the team mates are used to be young musicians, while the others took part in football young teams.<br/>
+There are team members who used to command teams in I.D.F, while one was a "kashrut" supervisor, and one decided to continue his studying as a practical Engineer.<br/>
+There are team members that are in a long relationship (more than 4 years), and team members who are single.<br/>
 We are also supporting different sport teams in Jerusalem, between the red and the yellow colors.
 
 ## Client

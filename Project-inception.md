@@ -26,17 +26,17 @@
 
 ### Main assignments:
 
-Requirements- Meeting the client (organisation's contact) and decide about the main goals of the application. Write summary document which include the main topic of the meeting. **Estimated Duration: 1 week.**
+***Requirements*** - Meeting the client (organisation's contact) and decide about the main goals of the application. Write summary document which include the main topic of the meeting. **Estimated Duration: 1 week.**
 
-Prototype- This step includes producing a prototype, afterwards a meeting with the client so we can be sure we satisfied his demands. **Estimated Duration: 2 week**.
+***Prototype*** - This step includes producing a prototype, afterwards a meeting with the client so we can be sure we satisfied his demands. **Estimated Duration: 2 week**.
 
-Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines for each task. **Estimated Duration: 2 weeks.**
+***Planning*** - This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines for each task. **Estimated Duration: 2 weeks.**
 
-Implementation- This step will be divided into 2-3 sprints, while we should achieve great result at the end of each sprint. Every sprint starts by creating tasks and impose them to any staff members, while testing the app after every while. Meet the client at the end of the process, and try to contact him at the end of each sprint. **Estimated Duration: 6 weeks.**
+***Implementation*** - This step will be divided into 2-3 sprints, while we should achieve great result at the end of each sprint. Every sprint starts by creating tasks and impose them to any staff members, while testing the app after every while. Meet the client at the end of the process, and try to contact him at the end of each sprint. **Estimated Duration: 6 weeks.**
 
-Testings - This step includes application testing, includes other students' testing. **Estimated Duration: 1-2 weeks.**
+***Testings*** - This step includes application testing, includes other students' testing. **Estimated Duration: 1-2 weeks.**
 
-Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new testings. **Estimated Duration: 1-2 weeks.**
+***Changes*** - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new testings. **Estimated Duration: 1-2 weeks.**
 
 During each step, we make tests.
 There might be some unexpected meetings with the client.

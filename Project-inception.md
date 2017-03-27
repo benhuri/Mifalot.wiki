@@ -21,7 +21,7 @@
 4. Start writing the first code of the app, and make sure it stays generic.
 5. Test application performance and make sure it is easy to use.
 6. Make sure that the client is satisfied, so that the application match his expectations.
-7. Let the client and the users try to work with the application, so we can find leaks and problems.   
+7. Let the client and small group of testing users try to work with the application, so we can find leaks and problems.   
 
 
 ### Main assignments:

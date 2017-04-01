@@ -5,11 +5,11 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 1. List of User Stories that are sorted by the customer needs and divided by rounds.
 2. Exploring the necessary development tools: <br/> 
-   * Display Prototype<br/> 
-   * Start using the version control system<br/> 
-   * Preliminary
-3. documentation
-4. The first round design method Scram.
+   * Display Prototype.<br/> 
+   * Start using the version control system.<br/> 
+   * Preliminary.
+3. documentation.
+4. The first round will be designed in the Scrum method.
 
 ## Team Roles
 

@@ -15,9 +15,9 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 
 
 ## Risk management:
-|  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive response              |
+|  #  | Main ability | Description | Risks |
 | ---- |----- |:----------:|:----------:|:---------:| -------------------------------- |
-| 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
+| 1 | Distribution | 3 | 4 | 12 | Periodic tests to demonstrate load |
 | 2 | Going off schedule | 2 | 5 | 10 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |
 | 3 | Unsatisfied client | 2 | 5 | 10 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting |
 | 4 | Requirements changes by the client | 5 | 4 | 20 | Modular programming with a lot of components | 

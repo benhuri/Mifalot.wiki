@@ -24,12 +24,11 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 |5|Distribution|Using "Firebase" as our main distribution platform. |High|
 |6|Push notifications|User(management member and/or coach) can send push notifications.|Medium|
 |7|Erase profile (admin)|Admin can delete a user who left the organisation.|Medium|
-|8|Media messages|User can upload pictures and videos and send them as a message. |Medium|
+|8|Media messages|User can upload pictures and videos and attach them to a message. |Medium|
 |9|Forgot password|User can retrieve his password if he forgot it.|Medium|
-|10|Connection to "Mifalot" database|Connect to "Mifalot" database and get relevant data.|Medium|
-|11|Read messages|User can read messages|Medium|
-|12|Delete or edit messages|User can delete or edit messages.|Low|
-|13|Statistics|The system will provide statistics such as how many messages were sent by a user.|Low|
+|10|Read messages|User can read messages.|Medium|
+|11|Delete or edit messages|User can delete or edit messages.|Low|
+|12|Statistics|The system will provide statistics such as how many messages were sent by a user.|Low|
 
 
 ### Main Product Features & Capabilities

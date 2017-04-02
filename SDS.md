@@ -58,6 +58,13 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 
 #### Security
 
-### Initial Test Plan (optional)
+### Initial Test Plan
+This is an initial test plan. This plan will be change through the development process.
+ * Accessing from different browsers.
+ * Opening dummy accounts and check the behavior.
+ * Editing the profile in different sorts of data.
+ * Add and remove pupils from the trainer lists.
+ * Try to access different teams pupil's data.
+ * Check the availability of push notifications by sending massages and attendance form submit.
 
 ### Wireframes

@@ -51,12 +51,15 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 ### Persistence
 
 ### Non-functional Requirements
- * User verification will be verify by user name and password.
+ * The server will withstand the load.
+ * The web-app should work with all browsers (Especially Chrome, Explorer, Firefox, Opera, Safari and other android browsers).  
+ * User verification will be verify by ID and password.
  * The password will be Encrypted by using MD5.
- * The database should be big and quick enough.
+ * The database should be big and quick enough (depends on Mifalot DB).
  * Simple and clear user interface.
- * Before the first use, the user will be required to accept the use terms of the organization.
  * The application usage will be completely free. 
+
+
 
 #### Security
 

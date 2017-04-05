@@ -64,11 +64,11 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 | ---- |----- |:----------:|:----------:|:---------:|:---------:|:--------------------------------- |
 | 1 | Application load | 2 | 3 | 6 | Periodic tests to demonstrate load | Server expansion |
 | 2 | Going off schedule | 1 | 3 | 3 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  | Release app beta version, with minimal functionality until everything would be completed |
-| 3 | Unsatisfied client | 2 | 5 | 10 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting |
-| 4 | Requirements changes by the client | 5 | 4 | 20 | Modular programming with a lot of components | 
-| 5 | Lack of knowledge of developments software | 3 | 5 | 15 | 1. Picking the right developments crew and make previous preparation <br/> 2. Reading online materials and consultations with experienced people |
-| 6 | Unfamiliarity with the development environment | 3 | 3 | 9 | Reading online materials and consultations with experienced people |
-| 7 | Lower app performance as a result of operation updates | 2 | 3 | 6 | Pushing updates to the application and code improvement 
+| 3 | Unsatisfied client | 1 | 3 | 3 | 1. Make appointments every few weeks <br/> 2. Create prototype at every meeting | Try to understand why the client isn't satisfied and fix the problems we have. |
+| 4 | Requirements changes by the client | 3 | 3 | 9 | Modular programming with a lot of components | Change relevant classes in the modular code, and not the whole program. |
+| 5 | Lack of knowledge of developments software | 2 | 3 | 6 | 1. Picking the right developments crew and make previous preparation <br/> 2. Reading online materials and consultations with experienced people | Take advice from other students who have enough knowledge. |
+| 6 | Unfamiliarity with the development environment | 2 | 2 | 4 | Reading online materials and consultations with experienced people | Get advice from the course's crew and see how to figure out a new programming environment. |
+| 7 | Lower app performance as a result of operation updates | 1 | 2 | 2 | Pushing updates to the application and code improvement | Maintenance of pushing updates to the application and code improvement |
 
 
 

@@ -60,7 +60,7 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
  * The application usage will be completely free. 
 
 ## Risk management:
-|  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive response              |
+|  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive response  | Treatment if occurred              |
 | ---- |----- |:----------:|:----------:|:---------:| -------------------------------- |
 | 1 | Application load | 3 | 4 | 12 | Periodic tests to demonstrate load |
 | 2 | Going off schedule | 2 | 5 | 10 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  |

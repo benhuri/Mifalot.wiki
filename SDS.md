@@ -13,7 +13,7 @@ According to the use cases and the user stories that were described in the SRS p
 
 In this document there are several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.
 
-### Capabilities:
+### Main Product Features & Capabilities
 
 |       | Main ability      | Description    | Risks                                                           |
 |-------|-------------------|----------------|-----------------------------------------------------------------|
@@ -31,7 +31,7 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 |12|Statistics|The system will provide statistics such as how many messages were sent by a user.|Low|
 
 
-### Main Product Features & Capabilities
+
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)

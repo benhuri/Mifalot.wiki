@@ -1,1 +1,1 @@
-Welcome to the wiki of 'Mifalot'!
+Welcome to the wiki page of 'Mifalot'!

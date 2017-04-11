@@ -49,8 +49,11 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
-Al the application's data will be saved at Firebase's database, a real-time cloud-hosted (NoSQL)database. Data is stored as JSON and synchronized in real time to every connected client. We will build cross-platform app with iOS, Android, and web's SDKs, all of the clients share one real-time Database instance and automatically receive updates.
-Data is persisted locally, and even while offline, realtime events continue to fire, giving the end user a responsive experience. When the device regains connection, the Realtime Database synchronizes the local data changes with the remote updates that occurred while the client was offline, merging any conflicts automatically.
+The application's data will be saved at Firebase's database, a real-time(NoSQL), cloud-hosted database. The data will be stored as JSON and synchronized in real-time to every connected client. We will build cross-platform app with iOS, Android, and web's SDKs, all of the clients share one real-time Database instance and automatically receive updates.
+Data is persisted locally, and even while offline, real-time events continue to fire, giving the end user a responsive experience. When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates that occurred while the client was offline, merging any conflicts automatically.<br/><br/>
+#### Data Structure Diagrams:<br/>
+![User](https://github.com/benhuri/Mifalot/blob/master/Docs/Diagrams/UserDb_diagram.PNG) <br/> 
+![Attendance](https://github.com/benhuri/Mifalot/blob/master/Docs/Diagrams/AttendanceDb_diagram.PNG)
 
 ### Non-functional Requirements
  * The server will withstand the load.

@@ -49,3 +49,6 @@ The  available details are: Profile photo, email address, phone number, living a
 
 _**Logout:**_<br/>
 Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
+
+### Technical Support and Bugs
+For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/benhuri/Mifalot/wiki/Team-page).<br/>

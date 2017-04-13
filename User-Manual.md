@@ -2,6 +2,7 @@
 
 'Mifalot' is a web application that supposed to help the staff members to control the training attendance and supervise the pupils progress and condition. In addition, the application provides the users to send and receive important messages in broadcast distribution, and simplify the communication between all of the staff members of 'Mifalot'.
 
+
 ### Install
 
 Mobile users need to download the application. This is a web application and nothing need to be installed. 
@@ -26,4 +27,25 @@ _**Main Navigator:**_<br/>
 After Signing in the user will move to the main navigator. From this page the user can move to 'Attendance check', 'Attendance report', 'Messages', 'Personal profile' and 'Logout' by press on the relevant button.<br/>
 ![Main Navigator](https://github.com/benhuri/Mifalot/blob/master/Docs/images/main_prototype.PNG)
 
+_**Attendance Check:**_<br/>
+This feature is available only to users with 'Trainer' permission.<br/>
+Every trainer can see only his team's pupils.In case that the trainer has more than one team, he will need to choose the right team. The trainer need to define the current date and mark if the pupil is present or not.In addition, the trainer can write notes about special cases about the presence of the pupils in the text box at the bottom of the page. At the end of the checking the user need to press on save button, the details will be saved automatically in the database and will update the relevant report table. In case that a pupil missing more than twice in a row he area supervisor will get a push notification about this information.<br/>
+[An image is not available yet]
 
+_**Attendance Report:**_<br/>
+This feature is available for all the users, but every user can see reports only for pupils than under his responsibilities(for example, trainers will see the pupils they train and area supervisor will see the pupils that train in their area). This page contains a table for each team that detail about every team's pupil attendance history. The table update constantly while the trainer check attendance and it can't be changed.<br/>
+[An image is not available yet]
+
+_**Messages:**_<br/>
+The purpose of this feature is to send and receive broadcast messages and not personal messages. Every user can send a message if he think it is imported enough that all the other users will know. Every user will get a push notification for every message that one of the other users sent.<br/>
+To send a message, the user need to press on 'New Message', pick the title's label that describe his message content and write an appropriate title. The user should write the content of the message and press on 'Send Broadcast'.<br/>
+For view a received message, the user need to press on 'Inbox' and pick the wanted message to read.<br/>
+[An image is not available yet]
+
+_**Personal Profile:**_<br/>
+Every user can decide which optional details to share with other users so that they could recognize him, besides the user name.
+The  available details are: Profile photo, email address, phone number, living area and teams area.<br/>
+[An image is not available yet]
+
+_**Logout:**_<br/>
+Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.

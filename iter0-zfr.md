@@ -14,12 +14,15 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ## Team Roles
 
 ## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and boards
 #### Total Estimation
 #### Screen shots
 
 ## Documentation
-Relevant docs. diagrams
+#### Manuals:
+[User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
+[Developers-Manual](https://github.com/benhuri/Mifalot/wiki/Developer-Manual)
+
 
 ## Meeting Summaries
 

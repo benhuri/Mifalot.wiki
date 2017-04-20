@@ -15,8 +15,8 @@ The code is managed on 'github', and was written by the following languages:
 
 ### Version Upgrade
 Every version of the application will be numbered as X.Y
-X - The number of the version.
-Y - The number of the bug fixed update.
+* X - The number of the version.
+* Y - The number of the bug fixed update.
 
 ### Compilation
 The code is ready for running and don't need any compilation. Just enter the URL and use the application.<br/>

@@ -88,8 +88,10 @@ Test scenarios:
 | - | ----------- | -------------------| ---------------- |
 | 1 |  Web user authentication | Perform login attempts with **correct** user information | Login successfully to the system |
 | 2 |  Web user authentication | Perform login attempts with **incorrect** user information | Failed to connect to the system and displayed an appropriate error message |
-| 3 | Presence | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
-| 4 | Presence | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
+| 3 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
+| 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
+| 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
+
 
 ### Iteration 2:
 * US: .

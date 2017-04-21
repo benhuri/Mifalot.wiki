@@ -19,6 +19,38 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
 
 ## Task Management
+
+--- 
+
+# TODO: fills iterations
+
+### Iteration 1:
+* US1: Web user authentication - **Login page.**
+*
+*
+*
+
+### Iteration 2:
+* US: .
+*
+*
+*
+
+### Iteration 3:
+* US:.
+*
+*
+*
+
+### Iteration 4:
+* US: .
+*
+*
+*
+
+
+--- 
+
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and boards
 #### Total Estimation
 #### Screen shots

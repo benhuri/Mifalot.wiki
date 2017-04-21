@@ -82,7 +82,7 @@ Test scenarios:
 
 </ul>
 
-### Tests scenarios: 
+### Test scenarios: 
 
 | # | User Story  |  Test description  | Expected results |
 | - | ----------- | -------------------| ---------------- |

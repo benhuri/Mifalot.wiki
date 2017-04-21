@@ -71,15 +71,25 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Iteration 1:
 <ul>
-<li> US1: Web user authentication - **Login page.** </li>
+
+<li> US1: Web user authentication -  **Login page.**  </li>
+
+<li> US1: Web user authentication -  **Login page.**  </li>
 Test scenarios: 
 
-<li> US1: Web user authentication - **Login page.** </li>
-Test scenarios: 
-<li> US1: Web user authentication - **Login page.** </li>
+<li> US1: Web user authentication -  **Login page.**  </li>
 Test scenarios: 
 
 </ul>
+
+Test scenarios: 
+
+| # | User Story  |  Test description  | Expected results |
+| - | ----------- | -------------------| ---------------- |
+| 1 |  Web user authentication | Perform login attempts with **correct** user information | Login successfully to the system |
+| 2 |  Web user authentication | Perform login attempts with **incorrect** user information | Failed to connect to the system and displayed an appropriate error message |
+| 3 | Presence | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
+| 4 | Presence | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
 
 ### Iteration 2:
 * US: .

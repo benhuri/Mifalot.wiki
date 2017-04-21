@@ -68,3 +68,33 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ### Process, Methods & Tools
 
 ## Next [[Iter1-MVP-XXX]] Planning
+
+### Iteration 1:
+<ul>
+<li> US1: Web user authentication - **Login page.** </li>
+Test scenarios: 
+
+<li> US1: Web user authentication - **Login page.** </li>
+Test scenarios: 
+<li> US1: Web user authentication - **Login page.** </li>
+Test scenarios: 
+
+</ul>
+
+### Iteration 2:
+* US: .
+*
+*
+*
+
+### Iteration 3:
+* US:.
+*
+*
+*
+
+### Iteration 4:
+* US: .
+*
+*
+*

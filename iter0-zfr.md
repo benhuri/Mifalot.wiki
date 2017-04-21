@@ -91,6 +91,7 @@ Test scenarios:
 | 3 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
 | 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
 | 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
+| 6 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Unchecking in the presence check box updates the information about the presence of the apprentice | Warning message for an apprentice who has not reached two consecutive training sessions |
 
 
 ### Iteration 2:

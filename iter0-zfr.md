@@ -92,7 +92,7 @@ Test scenarios:
 | 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
 | 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
 | 6 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Warning message for an apprentice who has not reached two consecutive training sessions |
-
+| 7 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |
 
 ### Iteration 2:
 * US: .

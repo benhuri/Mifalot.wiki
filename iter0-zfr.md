@@ -89,8 +89,11 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 10 | Add Experience | Access shared experiences **from different users** after adding a new experience | The user will be able to see the new experience among other shared experiences |
 | 11 | Update Experience | Editing information of a user-shared experience | The edited information will be updated and saved |
 | 12 | Update Experience | Editing information of **another** user-shared experience | Editing attempt will be blocked |
+| 13 | Read Experience | Access to the pool of experiences and reading an experience | Reading the experience successfully |
+| 14 | Comment On Experience | Enter the experience and add a comment | The comment will be successfully added to the rest of the experience responses |
+| 15 | Comment On Experience | Enter the experience **after** a new comment was added | The new response will appear among the rest of the experience responses to all users |
 
-Update Experience
+
 ### Iteration 2:
 * US: .
 *

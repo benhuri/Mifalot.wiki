@@ -86,8 +86,11 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 7 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |
 | 8 | Add Experience | Adding an experience from a specific workout | The experience will be added to other shared experiences |
 | 9 | Add Experience | Access shared experiences **after** adding a new experience | The new experience will be found among other shared experiences |
-| 9 | Add Experience | Access shared experiences **from different users** after adding a new experience | The user will be able to see the new experience among other shared experiences |
+| 10 | Add Experience | Access shared experiences **from different users** after adding a new experience | The user will be able to see the new experience among other shared experiences |
+| 11 | Update Experience | Editing information of a user-shared experience | The edited information will be updated and saved |
+| 12 | Update Experience | Editing information of **another** user-shared experience | Editing attempt will be blocked |
 
+Update Experience
 ### Iteration 2:
 * US: .
 *

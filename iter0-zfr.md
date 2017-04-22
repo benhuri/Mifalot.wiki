@@ -75,8 +75,8 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Test scenarios: 
 
-| # | User Story  |  Test description  | Expected results |
-| - | ----------- | -------------------| ---------------- |
+| # |    User Story    |   Test description   |    Expected results   |
+| - | ---------------- | ---------------------| --------------------- |
 | 1 |  Web user authentication | Perform login attempts with **correct** user information | Login successfully to the system |
 | 2 |  Web user authentication | Perform login attempts with **incorrect** user information | Failed to connect to the system and displayed an appropriate error message |
 | 3 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
@@ -93,7 +93,8 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 14 | Comment On Experience | Enter the experience and add a comment | The comment will be successfully added to the rest of the experience responses |
 | 15 | Comment On Experience | Enter the experience **after** a new comment was added | The new response will appear among the rest of the experience responses to all users |
 | 16 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
-| 17 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
+| 17 | Remove Experience | Access to shared experiences from different users **after some experience was deleted** | The experience no longer appears in the app |
+| 18 | Remove Experience | Access to some experience **of another user** and try to delete it | The deletion attempt will be rejected or the delete option will not appear |
 
 ### Iteration 2:
 * US: .

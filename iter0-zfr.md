@@ -85,7 +85,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 6 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Warning message for an apprentice who has not reached two consecutive training sessions |
 | 7 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |
 | 8 | Add Experience | Adding an experience from a specific workout | The experience will be added to other shared experiences |
-| 9 | Add Experience | Access shared experiences *After* Adding a new experience | The new experience will be found among other shared experiences |
+| 9 | Add Experience | Access shared experiences **After** Adding a new experience | The new experience will be found among other shared experiences |
 
 
 ### Iteration 2:

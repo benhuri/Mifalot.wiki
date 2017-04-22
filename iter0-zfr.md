@@ -70,17 +70,8 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ## Next [Iter1-MVP-XXX](https://github.com/benhuri/Mifalot/wiki/iter1---MVP) Planning
 
 ### Iteration 1:
-<ul>
+* US1: Web user authentication -  **Login page.** 
 
-<li> US1: Web user authentication -  **Login page.**  </li>
-
-<li> US1: Web user authentication -  **Login page.**  </li>
-Test scenarios: 
-
-<li> US1: Web user authentication -  **Login page.**  </li>
-Test scenarios: 
-
-</ul>
 
 ### Test scenarios: 
 
@@ -93,6 +84,9 @@ Test scenarios:
 | 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
 | 6 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Warning message for an apprentice who has not reached two consecutive training sessions |
 | 7 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |
+| 8 | Add Experience | Adding an experience from a specific workout | The experience will be added to other shared experiences |
+| 9 | Add Experience | Access shared experiences *After* Adding a new experience | The new experience will be found among other shared experiences |
+
 
 ### Iteration 2:
 * US: .

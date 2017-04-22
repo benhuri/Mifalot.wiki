@@ -92,7 +92,8 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 13 | Read Experience | Access to the pool of experiences and reading an experience | Reading the experience successfully |
 | 14 | Comment On Experience | Enter the experience and add a comment | The comment will be successfully added to the rest of the experience responses |
 | 15 | Comment On Experience | Enter the experience **after** a new comment was added | The new response will appear among the rest of the experience responses to all users |
-
+| 16 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
+| 17 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
 
 ### Iteration 2:
 * US: .

@@ -43,6 +43,7 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
+![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
 
 ### CRC Cards & Class Diagrams
 

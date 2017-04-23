@@ -97,19 +97,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 | 17 | Remove Experience | Access to shared experiences from different users **after some experience was deleted** | The experience no longer appears in the app |
 | 18 | Remove Experience | Access to some experience **of another user** and try to delete it | The deletion attempt will be rejected or the delete option will not appear |
 
-### Iteration 2:
-* US: .
-*
-*
-*
-
-### Iteration 3:
-* US:.
-*
-*
-*
-
-### Iteration 4:
+### Iteration 1:
 * US: .
 *
 *

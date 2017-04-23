@@ -12,11 +12,12 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 4. The first round will be designed in the Scrum method.
 
 ## Team Roles
-1. GK - Dudi Hakakyan.
-2. LWF - Ben Huri.
-3. Code manager- Kfir Cohen.
-4. Iteration performer - Matan Ankona.
+1. Scrum master - Dudi Hakakyan.
+2. Product owner - Ben Huri.
+3. Dev. Stakeholder - Kfir Cohen.
+4. Architecture designer - Matan Ankona.
 4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
+
 
 ## Task Management
 

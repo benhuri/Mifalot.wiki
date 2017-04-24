@@ -78,6 +78,8 @@ Data is persisted locally, and even while offline, real-time events continue to 
 | 6 | Going off schedule | 1 | 3 | 3 | 1. Correct and reasonable divide of the project to the team members <br/> 2. Well defined goal assignment  | Release app beta version, with minimal functionality until everything would be completed. |
 | 7 | Lower app performance as a result of operation updates | 1 | 2 | 2 | Pushing updates to the application and code improvement | Maintenance of pushing updates to the application and code improvement. |
 
+##### Main risk treatment
+The main risk in "Requirements changes by the client". Our client didn't come to the organisation fair, so the requirements wasn't well defined. After the first meeting we discovered that he has other demands than those that was mentioned in the first organisation's document, that was sent to us at the beginning of the course. We will handle this risk with a deeper and tighter surveillance. The prototype we built helped us and the client (Tomer Halperin) understand the parts of the system that we have to deal with, and helped us verify that this is the app he mention to. The diagrams help us understand which classes we will need and which platforms we will use.
 
 
 #### Security

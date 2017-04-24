@@ -21,10 +21,6 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ## Task Management
 
---- 
-
-# TODO: fills iterations
-
 ### Iteration 1 - Checklist & login:
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**
@@ -46,9 +42,6 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ### Iteration 4 - Testing:
 Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
-
---- 
-
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
 #### Screen shots
@@ -67,8 +60,12 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 
 ## Next [Iter1-Checklist](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist) Planning
 
-### Iteration 1:
-* US1: Web user authentication -  **Login page.** 
+In the next iteration, the following functionality will be finished:
+ 
+### Iteration 1 - Checklist & login:
+* US6-8: Web user authentication - **Login page.**
+* US9: Presence - **Presence page creation**
+* US10: Presence Checking - **Add presence features**
 
 
 ### Test scenarios: 
@@ -80,19 +77,6 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 | 3 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
 | 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
 | 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
-| 6 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Warning message for an apprentice who has not reached two consecutive training sessions |
-| 7 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |
-| 8 | Add Experience | Adding an experience from a specific workout | The experience will be added to other shared experiences |
-| 9 | Add Experience | Access shared experiences **after** adding a new experience | The new experience will be found among other shared experiences |
-| 10 | Add Experience | Access shared experiences **from different users** after adding a new experience | The user will be able to see the new experience among other shared experiences |
-| 11 | Update Experience | Editing information of a user-shared experience | The edited information will be updated and saved |
-| 12 | Update Experience | Editing information of **another** user-shared experience | Editing attempt will be blocked |
-| 13 | Read Experience | Access to the pool of experiences and reading an experience | Reading the experience successfully |
-| 14 | Comment On Experience | Enter the experience and add a comment | The comment will be successfully added to the rest of the experience responses |
-| 15 | Comment On Experience | Enter the experience **after** a new comment was added | The new response will appear among the rest of the experience responses to all users |
-| 16 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
-| 17 | Remove Experience | Access to shared experiences from different users **after some experience was deleted** | The experience no longer appears in the app |
-| 18 | Remove Experience | Access to some experience **of another user** and try to delete it | The deletion attempt will be rejected or the delete option will not appear |
 
 ### Project management board's screenshots
 

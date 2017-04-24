@@ -91,6 +91,7 @@ The main risk in "Requirements changes by the client". Our client didn't come to
 
 
 #### Security
+Passwords encrypted by MD5. We would work with firebase DB, which is already secured.
 
 ### Initial Test Plan
 This is an initial test plan. This plan will be change through the development process.

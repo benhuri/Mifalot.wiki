@@ -46,6 +46,63 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 ![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
 
 ### CRC Cards & Class Diagrams
+- CRC Cards:
+
+| Coach |
+|:--------------------------:|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| knows his id | |
+| knows his name | |
+| knows all the managed teams| |
+| (does) presence checking | Attendance list |
+| (does) add experience | Message |
+| (does) remove experience | Message |
+| (does) update experience | Message |
+
+| Management member |
+|:--------------------------:|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| knows his id | |
+| knows his name | |
+| (does) send push message | Message |
+| (does) presence report | Reports |
+| (does) presence alert | |
+| (does) presence viewing | |
+
+| Attendance list |
+|:--------------------------:|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| knows his type | |
+| (does) save data | |
+| (does) sort attendance list | |
+| (does) watch attendance list| |
+| (does) edit attendance list| |
+
+| Message |
+|:--------------------------:|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| (does) write message | |
+| (does) remove message | |
+| (does) edit message | |
+| (does) read message | |
+
+| Reports |
+|:--------------------------:|
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| knows is table | |
+| (does) sort reports| |
+
+- Class diagrams:
 
 This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)

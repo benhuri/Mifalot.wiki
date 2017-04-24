@@ -56,6 +56,8 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
 [Developers-Manual](https://github.com/benhuri/Mifalot/wiki/Developer-Manual)
 
+## Deployment
+[Mifalot-app](https://application-d2061.firebaseapp.com/)
 
 ## Meeting Summaries
 

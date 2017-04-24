@@ -68,7 +68,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Process, Methods & Tools
 
-## Next [Iter1-MVP-XXX](https://github.com/benhuri/Mifalot/wiki/iter1---MVP) Planning
+## Next [Iter1-Checklist](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist) Planning
 
 ### Iteration 1:
 * US1: Web user authentication -  **Login page.** 

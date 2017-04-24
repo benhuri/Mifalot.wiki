@@ -75,6 +75,8 @@ Data is persisted locally, and even while offline, real-time events continue to 
  * Simple and clear user interface.
  * The application usage will be completely free. 
 
+The design diagrams would help us to see the whole picture of the app's requirements, so we can see where the non-functional requirements should integrate in the app.
+
 ## Risk management:
 |  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive program  | Treatment if occurred              |
 | ---- |----- |:----------:|:----------:|:---------:|:---------:|:--------------------------------- |

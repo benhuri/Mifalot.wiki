@@ -25,29 +25,26 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 # TODO: fills iterations
 
-### Iteration 1:
-* US1: Web user authentication - **Login page.**
-*
-*
-*
+### Iteration 1 - Checklist & login:
+* US6-8: Web user authentication - **Login page.**
+* US9: Presence - **Presence page creation**
+* US10: Presence Checking - **Add presence features** 
 
-### Iteration 2:
-* US: .
-*
-*
-*
+### Iteration 2 - Report & Management:
+* US12: Presence Report - **Pupil's history of attendance table**
+* US11: Presence alert - **Message of missing pupil for few times in a row**
+* User Management - **Add or remove users**
 
-### Iteration 3:
-* US:.
-*
-*
-*
 
-### Iteration 4:
-* US: .
-*
-*
-*
+### Iteration 3 - Experiences:
+* US1: Add experience - **Send messages ability**
+* US2: Remove experience - **Remove messages ability**
+* US3: Update experience - **Update messages ability**
+* US4: Comment on experience - **Comment on messages ability**
+* US5: Read experience - **Read messages ability**
+
+### Iteration 4 - Testing:
+Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
 
 --- 

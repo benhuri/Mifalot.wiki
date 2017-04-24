@@ -1,4 +1,4 @@
-****# Iteration 0 - Zero Feature Release
+# Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
 The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Release), the first iteration, focuses on the administrative organization and infrastructure without product supply. The ZFR contains:

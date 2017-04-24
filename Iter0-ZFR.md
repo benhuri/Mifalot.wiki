@@ -94,10 +94,10 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 | 17 | Remove Experience | Access to shared experiences from different users **after some experience was deleted** | The experience no longer appears in the app |
 | 18 | Remove Experience | Access to some experience **of another user** and try to delete it | The deletion attempt will be rejected or the delete option will not appear |
 
-###Project management board's screenshots
+### Project management board's screenshots
 
-####Before
+#### Before
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
 
-####After
+#### After
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)

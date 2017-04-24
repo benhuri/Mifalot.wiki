@@ -103,5 +103,3 @@ This is an initial test plan. This plan will be change through the development p
  * Add and remove pupils from the trainer lists.
  * Try to access different teams pupil's data.
  * Check the availability of push notifications by sending massages and attendance form submit.
-
-### Wireframes

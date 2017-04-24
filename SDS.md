@@ -35,9 +35,9 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
-- [[User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)]
-- [[SDS](https://github.com/benhuri/Mifalot/wiki/SDS)]
-- [[SDS Review Summary]()]
+- [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)
+- [SDS](https://github.com/benhuri/Mifalot/wiki/SDS)
+- [SDS Review Summary]()
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)

@@ -52,7 +52,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 --- 
 
-#### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and boards
+#### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
 #### Screen shots
 

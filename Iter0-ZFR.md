@@ -46,6 +46,11 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 #### Total Estimation
 #### Screen shots
 
+* Before: 
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
+
+* After: 
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)
 ## Documentation
 #### Manuals:
 [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
@@ -77,11 +82,3 @@ In the next iteration, the following functionality will be finished:
 | 3 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
 | 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
 | 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
-
-### Project management board's screenshots
-
-#### Before
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
-
-#### After
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)

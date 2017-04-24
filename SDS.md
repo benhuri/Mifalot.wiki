@@ -40,23 +40,23 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 - [SDS Review Summary](https://github.com/benhuri/Mifalot/issues/25)
 
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
-This diagram is represent and demonstrate' in generally, the process of the application, from the moment that the user send a request until he get the wanted page. <br/>
+This diagram is represent and demonstrate, in generally, the process of the application, from the moment that the user send a request until he get the wanted page. <br/>
 ![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
 
 ### CRC Cards & Class Diagrams
 
+This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)
 
 ### Behaviour : Sequence and/or State Diagrams
-- Login to system:
-
+- **Login to system:**<br/>
+This diagram is demonstrate, in generally, the login system and how it works.
 ![Sequence diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram%20-%20login.jpg)
 
-- Marking presence:
-
+- **Marking presence:**<br/>
+This diagram is demonstrate, in generally, the attendance checking system and how it works.
 ![Sequence diagrams2](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram2%20-%20attendance%20list.jpg)
 
 ### Persistence

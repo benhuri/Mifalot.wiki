@@ -48,8 +48,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 ### CRC Cards & Class Diagrams
 - CRC Cards:
 
-| Coach |
-|:--------------------------:|
+**Coach** 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -61,8 +60,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) remove experience | Message |
 | (does) update experience | Message |
 
-| Management member |
-|:--------------------------:|
+**Management member**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -73,8 +71,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) presence alert | |
 | (does) presence viewing | |
 
-| Attendance list |
-|:--------------------------:|
+**Attendance list**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -84,8 +81,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) watch attendance list| |
 | (does) edit attendance list| |
 
-| Message |
-|:--------------------------:|
+**Message**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -94,26 +90,29 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) edit message | |
 | (does) read message | |
 
-| Reports |
-|:--------------------------:|
+**Reports**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | knows is table | |
 | (does) sort reports| |
+<br/>
 
 - Class diagrams:
 
 This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
-![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)
 
-### Behaviour : Sequence and/or State Diagrams
+![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot-CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)
+
+### Behaviour 
 - **Login to system:**<br/>
 This diagram is demonstrate, in generally, the login system and how it works.
+
 ![Sequence diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram%20-%20login.jpg)
 
 - **Marking presence:**<br/>
 This diagram is demonstrate, in generally, the attendance checking system and how it works.
+
 ![Sequence diagrams2](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram2%20-%20attendance%20list.jpg)
 
 ### Persistence

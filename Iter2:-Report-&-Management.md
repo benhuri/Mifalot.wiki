@@ -66,7 +66,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Process, Methods & Tools
 
-## Next [Iter3: Experiences](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist-&-Login) Planning
+## Next [Iter3: Experiences](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences) Planning
 
 In the next iteration, the following functionality will be finished:
  

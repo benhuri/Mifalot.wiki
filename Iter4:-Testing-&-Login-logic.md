@@ -52,14 +52,3 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ## Retrospective
 
 ### Process, Methods & Tools
-
-
-### Test scenarios: 
-
-| # |    User Story    |   Test description   |    Expected results   |
-| - | ---------------- | ---------------------| --------------------- |
-| 1 |  Web user authentication | Perform login attempts with **correct** user information | Login successfully to the system |
-| 2 |  Web user authentication | Perform login attempts with **incorrect** user information | Failed to connect to the system and displayed an appropriate error message |
-
-
-Also we will test the whole app logic to check if everything is works fine.

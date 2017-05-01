@@ -86,3 +86,5 @@ In the next iteration, the following functionality will be finished:
 
 | # |    User Story    |   Test description   |    Expected results   |
 | - | ---------------- | ---------------------| --------------------- |
+| 1 | Presence Alert | Do not perform the presence of an apprentice in two consecutive training sessions | Warning message for an apprentice who has not reached two consecutive training sessions |
+| 2 | Presence Report | Pressing the "Reports of Apprentices" tab | Access to the presence history of each apprentice |

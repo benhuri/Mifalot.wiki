@@ -47,12 +47,16 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 #### Total Estimation
 #### Screen shots
 
-* Before: 
+* Project Management Board - Iter0 - Start:
+
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
 
-* After: 
+* Project Management Board - Iter0 - Finish:
+ 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)
+
 ## Documentation
+
 #### Manuals:
 [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
 [Developers-Manual](https://github.com/benhuri/Mifalot/wiki/Developer-Manual)

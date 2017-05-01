@@ -21,7 +21,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ## Task Management
 
-### Iteration 1 - Checklist & login:
+### Iteration 1 - Checklist & Login template:
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**
 * US10: Presence Checking - **Add presence features** 
@@ -39,8 +39,9 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 * US4: Comment on experience - **Comment on messages ability**
 * US5: Read experience - **Read messages ability**
 
-### Iteration 4 - Testing:
-Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
+### Iteration 4 - Testing & Login logic:
+* US6-8: Web user authentication - **Login logic.**
+* Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
@@ -65,7 +66,7 @@ Series of tests(in addition to the tests of every iteration) about the applicati
 
 ### Process, Methods & Tools
 
-## Next [Iter1-Checklist](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist) Planning
+## Next [Iter1: Checklist & Login template](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist-&-Login) Planning
 
 In the next iteration, the following functionality will be finished:
  

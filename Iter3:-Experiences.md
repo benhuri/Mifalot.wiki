@@ -21,17 +21,6 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ## Task Management
 
-### Iteration 1 - Checklist & Login template:
-* US6-8: Web user authentication - **Login page.**
-* US9: Presence - **Presence page creation**
-* US10: Presence Checking - **Add presence features** 
-
-### Iteration 2 - Report & Management:
-* US12: Presence Report - **Pupil's history of attendance table**
-* US11: Presence alert - **Message of missing pupil for few times in a row**
-* User Management - **Add or remove users**
-
-
 ### Iteration 3 - Experiences:
 * US1: Add experience - **Send messages ability**
 * US2: Remove experience - **Remove messages ability**

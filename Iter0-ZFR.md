@@ -60,6 +60,10 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ## Deployment
 [Mifalot-app](https://application-d2061.firebaseapp.com/)
 
+#### Use the following details to connect and check our app:
+* user-name: 1234
+* password: mifalot 
+
 ## Meeting Summaries
 
 ## Retrospective
@@ -70,10 +74,10 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 In the next iteration, the following functionality will be finished:
  
-### Iteration 1 - Checklist & login:
+### Iteration 1 - Checklist & Login template:
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**
-* US10: Presence Checking - **Add presence features**
+* US10: Presence Checking - **Add presence features** 
 
 
 ### Test scenarios: 

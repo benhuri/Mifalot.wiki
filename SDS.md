@@ -1,5 +1,13 @@
 # SDS - Software Design Specification
 
+## Table of Contents
+[Introduction Document Goals](../../wiki/SDS#introduction-document-goals)<br/>
+[Related Documentation](../../wiki/SDS#related-documentation)<br/>
+[UML Modeling](../../wiki/SDS#uml-modeling)<br/>
+[Risk Management](../../wiki/SDS#risk-management)<br/>
+[Initial Test Plan](../../wiki/SDS#initial-test-plan)<br/>
+
+
 ## Introduction Document Goals
 According to the use cases and the user stories that were described in the SRS pagee, we will build a guideline scheme for the project. This Document will describe the system architecture.
 
@@ -133,7 +141,7 @@ Data is persisted locally, and even while offline, real-time events continue to 
 
 The design diagrams would help us to see the whole picture of the app's requirements, so we can see where the non-functional requirements should integrate in the app.
 
-## Risk management:
+## Risk Management:
 |  #  | Risk    | Probability <br/> (P) | Severity <br/> (S) | Weight <br/> (P*S)  | Preventive program  | Treatment if occurred              |
 | ---- |----- |:----------:|:----------:|:---------:|:---------:|:--------------------------------- |
 | 1 | Requirements changes by the client | 3 | 3 | 9 | Modular programming with a lot of components (with the help of class diagram), make prototype straight after the first meeting with client. | Change relevant classes in the modular code, and not the whole program. |
@@ -151,7 +159,7 @@ The main risk in "Requirements changes by the client". Our client didn't come to
 #### Security
 Passwords encrypted by MD5. We would work with firebase DB, which is already secured.
 
-### Initial Test Plan
+## Initial Test Plan
 This is an initial test plan. This plan will be change through the development process.
  * Accessing from different browsers.
  * Opening dummy accounts and check the behavior.

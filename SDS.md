@@ -129,7 +129,7 @@ These classes are implement the most of the requirements and many methods.<br/>
 
 This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
 
-![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot-CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)
+![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/clss%20-%20diagrams.jpg)
 
 ### Behaviour 
 The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.

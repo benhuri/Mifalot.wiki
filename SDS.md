@@ -1,13 +1,24 @@
 # SDS - Software Design Specification
 
 ## Table of Contents
-* [Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)<br/>
+* [Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)
   * [Main Goals](https://github.com/benhuri/Mifalot/wiki/SDS#the-main-goals-of-the-design-page-are)
   * [Main Product Features & Capabilities](https://github.com/benhuri/Mifalot/wiki/SDS#main-product-features-and-capabilities)
-* [Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)<br/>
-* [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)<br/>
-* [Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)<br/>
-* [Initial Test Plan](https://github.com/benhuri/Mifalot/wiki/SDS#initial-test-plan)<br/>
+
+* [Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)
+
+* [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)
+  * [Deployment Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#deployment-diagrams)
+  * [CRC Cards & Class Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
+  * [Behaviour](https://github.com/benhuri/Mifalot/wiki/SDS#behaviour)
+  * [Persistence](https://github.com/benhuri/Mifalot/wiki/SDS#persistence)
+  * [Non-functional Requirements](https://github.com/benhuri/Mifalot/wiki/SDS#non-functional-requirements)
+
+* [Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)
+  * [Main risk treatment](https://github.com/benhuri/Mifalot/wiki/SDS#main-risk-treatment)
+  * [Security](https://github.com/benhuri/Mifalot/wiki/SDS#security)
+
+* [Initial Test Plan](https://github.com/benhuri/Mifalot/wiki/SDS#initial-test-plan)
 
 
 ## Introduction Document Goals
@@ -59,7 +70,7 @@ The following diagram contains the components that are used in the application, 
 
 ![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
 
-### CRC Cards & Class Diagrams
+### CRC Cards And Class Diagrams
 - CRC Cards:<br/>
 The following CRC cards contain the main classes of the application: Coach, Management member, Attendance list, Message, and Reports.<br/>
 These classes are implement the most of the requirements and many methods.<br/>

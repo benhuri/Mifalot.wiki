@@ -68,62 +68,14 @@ The following diagram contains the components that are used in the application, 
 * The server side is implemented by Json.
 * The DB is noSQL DB, implemented by Json and contains Users data, attendance of pupils and massages that added by the users.
 
-![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Deploment.jpg)
+![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Deployment.jpg)
 
 ### CRC Cards And Class Diagrams
 - CRC Cards:<br/>
 The following CRC cards contain the main classes of the application: Coach, Management member, Attendance list, Message, and Reports.<br/>
 These classes are implement the most of the requirements and many methods.<br/>
 
-**Coach:** 
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| knows his id | |
-| knows his name | |
-| knows all the managed teams| |
-| (does) presence checking | Attendance list |
-| (does) add experience | Message |
-| (does) remove experience | Message |
-| (does) update experience | Message |
-
-**Management member:**
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| knows his id | |
-| knows his name | |
-| (does) send push message | Message |
-| (does) presence report | Reports |
-| (does) presence alert | |
-| (does) presence viewing | |
-
-**Attendance list:**
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| knows his type | |
-| (does) save data | |
-| (does) sort attendance list | |
-| (does) watch attendance list| |
-| (does) edit attendance list| |
-
-**Message:**
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| (does) write message | |
-| (does) remove message | |
-| (does) edit message | |
-| (does) read message | |
-
-**Reports:**
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| knows is table | |
-| (does) sort reports| |
-<br/>
+![CRC class](https://github.com/benhuri/Mifalot/blob/master/Docs/images/CRC%20cards.jpg)
 
 - Class diagrams:
 

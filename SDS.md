@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)<br/>
   * [Main Goals](https://github.com/benhuri/Mifalot/wiki/SDS#the-main-goals-of-the-design-page-are)
-  * [Main Product Features & Capabilities](https://github.com/benhuri/Mifalot/wiki/SDS#main-product-features&capabilities)
+  * [Main Product Features & Capabilities](https://github.com/benhuri/Mifalot/wiki/SDS#main-product-features & capabilities)
 * [Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)<br/>
 * [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)<br/>
 * [Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)<br/>

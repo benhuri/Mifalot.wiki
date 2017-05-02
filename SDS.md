@@ -42,7 +42,7 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 
 
 ## Related Documentation
-- [Risk Management](https://github.com/benhuri/Mifalot/wiki/Project-inception)
+- [Risk Management](https://github.com/benhuri/Mifalot/wiki/Project-inception#risk-management)
 - [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)
 - [SDS](https://github.com/benhuri/Mifalot/wiki/SDS)
 - [SDS Review Summary](https://github.com/benhuri/Mifalot/issues/25)

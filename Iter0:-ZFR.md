@@ -74,7 +74,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Process, Methods & Tools
 
-## Next [Iter1: Checklist & Login template](https://github.com/benhuri/Mifalot/wiki/Iter1-Checklist-&-Login) Planning
+## Next [Iter1: Checklist & Login template](https://github.com/benhuri/Mifalot/wiki/Iter1:-Checklist-&-Login-template) Planning
 
 In the next iteration, the following functionality will be finished:
  

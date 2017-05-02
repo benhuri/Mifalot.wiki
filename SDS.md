@@ -2,6 +2,7 @@
 
 ## Table of Contents
 * [Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)<br/>
+  * [Main Goals](https://github.com/benhuri/Mifalot/wiki/SDS#the-main-goals-of-the-design-page-are)
 * [Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)<br/>
 * [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)<br/>
 * [Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)<br/>
@@ -11,7 +12,7 @@
 ## Introduction Document Goals
 According to the use cases and the user stories that were described in the SRS pagee, we will build a guideline scheme for the project. This Document will describe the system architecture.
 
-#### The goal of the design page is:
+#### The main goals of the design page are:
  * Preparation for the realization of our product.
  * Helps us to split the tasks of the implementation between the team members.
  * Checking the correctness of the software's design.
@@ -38,9 +39,6 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 |11|Delete or edit messages|User can delete or edit messages.|Low|
 |12|Statistics|The system will provide statistics such as how many messages were sent by a user.|Low|
 
-
-
-
 ## Related Documentation
 - [Risk Management](https://github.com/benhuri/Mifalot/wiki/Project-inception#risk-management)
 - [User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)
@@ -50,13 +48,22 @@ In this document there are several diagrams: Deployment diagram, CRC Cards, Clas
 ## UML Modeling
 
 ### Deployment Diagrams
-This diagram is represent and demonstrate, in generally, the process of the application, from the moment that the user send a request until he get the wanted page. <br/>
+The following diagram contains the components that are used in the application, and the type of the interfaces between them.
+
+* The user is a coach or a management member.
+* The application is visited manually by the user - directly from the browser(or by pressing on the mobile application).
+* The client side is implemented by angular 2.
+* The server side is implemented by Json.
+* The DB is noSQL DB, implemented by Json and contains Users data, attendance of pupils and massages that added by the users.
+
 ![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
 
 ### CRC Cards & Class Diagrams
-- CRC Cards:
+- CRC Cards:<br/>
+The following CRC cards contain the main classes of the application: Coach, Management member, Attendance list, Message, and Reports.<br/>
+These classes are implement the most of the requirements and many methods.<br/>
 
-**Coach** 
+**Coach:** 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -68,7 +75,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) remove experience | Message |
 | (does) update experience | Message |
 
-**Management member**
+**Management member:**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -79,7 +86,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) presence alert | |
 | (does) presence viewing | |
 
-**Attendance list**
+**Attendance list:**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -89,7 +96,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) watch attendance list| |
 | (does) edit attendance list| |
 
-**Message**
+**Message:**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -98,7 +105,7 @@ This diagram is represent and demonstrate, in generally, the process of the appl
 | (does) edit message | |
 | (does) read message | |
 
-**Reports**
+**Reports:**
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -113,13 +120,16 @@ This diagram is represent the function and attributes of the classes that needs 
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot-CRC%20Cards%20%26%20Class%20-%20Diagrams.jpg)
 
 ### Behaviour 
-- **Login to system:**<br/>
-This diagram is demonstrate, in generally, the login system and how it works.
+The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.
+
+- **Login System:**<br/>
+The following diagram shows the interaction between the user, the login screen and the DB, while performing login/logout.
 
 ![Sequence diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram%20-%20login.jpg)
 
-- **Marking presence:**<br/>
-This diagram is demonstrate, in generally, the attendance checking system and how it works.
+- **Presence Marking:**<br/>
+The following diagram shows the interaction and the process between the coach, attendance list, the DB, the Reports and the Management.<br/>
+The coach fill the attendance list that update the DB. The DB update the Report class(History table) and then the relevant management members and coaches get notification if needed.
 
 ![Sequence diagrams2](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram2%20-%20attendance%20list.jpg)
 

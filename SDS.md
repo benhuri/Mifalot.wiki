@@ -68,7 +68,7 @@ The following diagram contains the components that are used in the application, 
 * The server side is implemented by Json.
 * The DB is noSQL DB, implemented by Json and contains Users data, attendance of pupils and massages that added by the users.
 
-![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Mifalot%20-%20Deployment%20Diagrams.jpg)
+![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Deploment.jpg)
 
 ### CRC Cards And Class Diagrams
 - CRC Cards:<br/>

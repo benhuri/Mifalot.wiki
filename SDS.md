@@ -1,11 +1,11 @@
 # SDS - Software Design Specification
 
 ## Table of Contents
-[Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)<br/>
-[Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)<br/>
-[UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)<br/>
-[Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)<br/>
-[Initial Test Plan](https://github.com/benhuri/Mifalot/wiki/SDS#initial-test-plan)<br/>
+* [Introduction Document Goals](https://github.com/benhuri/Mifalot/wiki/SDS#introduction-document-goals)<br/>
+* [Related Documentation](https://github.com/benhuri/Mifalot/wiki/SDS#related-documentation)<br/>
+* [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)<br/>
+* [Risk Management](https://github.com/benhuri/Mifalot/wiki/SDS#risk-management)<br/>
+* [Initial Test Plan](https://github.com/benhuri/Mifalot/wiki/SDS#initial-test-plan)<br/>
 
 
 ## Introduction Document Goals

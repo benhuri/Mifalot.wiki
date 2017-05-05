@@ -10,7 +10,7 @@
 * [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)
   * [Deployment Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#deployment-diagrams)
   * [CRC Cards & Class Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
-  * [ERM](https://github.com/benhuri/Mifalot/wiki/SDS#erm)
+  * [ERD](https://github.com/benhuri/Mifalot/wiki/SDS#erd)
   * [Behavior (Sequence diagrams)](https://github.com/benhuri/Mifalot/wiki/SDS#behavior-sequence-diagrams)
   * [Persistence](https://github.com/benhuri/Mifalot/wiki/SDS#persistence)
   * [Non-functional Requirements](https://github.com/benhuri/Mifalot/wiki/SDS#non-functional-requirements)
@@ -84,10 +84,10 @@ This diagram is represent the function and attributes of the classes that needs 
 
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/clss%20-%20diagrams.jpg)
 
-### ERM
+### ERD
 The following diagram contains the components that are used in the application, and the relation between them. It also contains inheritance of classes.
 
-![ERM](https://github.com/benhuri/Mifalot/blob/master/Docs/Diagrams/Mifalot.jpg)  
+![ERD](https://github.com/benhuri/Mifalot/blob/master/Docs/Diagrams/Mifalot.jpg)  
 
 ### Behavior (Sequence diagrams)
 The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.

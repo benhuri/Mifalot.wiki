@@ -10,7 +10,7 @@
 * [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)
   * [Deployment Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#deployment-diagrams)
   * [CRC Cards & Class Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
-  * [Behaviour](https://github.com/benhuri/Mifalot/wiki/SDS#behaviour)
+  * [Behavior (Sequence diagrams)](https://github.com/benhuri/Mifalot/wiki/SDS#behaviour)
   * [Persistence](https://github.com/benhuri/Mifalot/wiki/SDS#persistence)
   * [Non-functional Requirements](https://github.com/benhuri/Mifalot/wiki/SDS#non-functional-requirements)
 
@@ -83,7 +83,7 @@ This diagram is represent the function and attributes of the classes that needs 
 
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/clss%20-%20diagrams.jpg)
 
-### Behaviour 
+### Behavior (Sequence diagrams)
 The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.
 
 - **Login System:**<br/>

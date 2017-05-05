@@ -87,7 +87,7 @@ This diagram is represent the function and attributes of the classes that needs 
 ### ERM
 The following diagram contains the components that are used in the application, and the relation between them. It also contains inheritance of classes.
 
-![ERM](https://github.com/benhuri/Mifalot/blob/master/Docs/images/clss%20-%20diagrams.jpg)  
+![ERM](https://github.com/benhuri/Mifalot/blob/master/Docs/Diagrams/Mifalot.jpg)  
 
 ### Behavior (Sequence diagrams)
 The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.

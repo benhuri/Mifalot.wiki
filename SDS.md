@@ -10,7 +10,7 @@
 * [UML Modeling](https://github.com/benhuri/Mifalot/wiki/SDS#uml-modeling)
   * [Deployment Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#deployment-diagrams)
   * [CRC Cards & Class Diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
-  * [Behavior - Sequence diagrams](https://github.com/benhuri/Mifalot/wiki/SDS#behaviour)
+  * [Behavior (Sequence diagrams)](https://github.com/benhuri/Mifalot/wiki/SDS#behavior-sequence-diagrams)
   * [Persistence](https://github.com/benhuri/Mifalot/wiki/SDS#persistence)
   * [Non-functional Requirements](https://github.com/benhuri/Mifalot/wiki/SDS#non-functional-requirements)
 

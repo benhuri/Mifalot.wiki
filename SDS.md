@@ -69,7 +69,7 @@ The following diagram contains the components that are used in the application, 
 * The server side is implemented by Json.
 * The DB is noSQL DB, implemented by Json and contains Users data, attendance of pupils and massages that added by the users.
 
-![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/class%20diagrams.jpg)
+![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Deployment.jpg)
 
 ### CRC Cards And Class Diagrams
 - CRC Cards:<br/>
@@ -82,7 +82,7 @@ These classes are implement the most of the requirements and many methods.<br/>
 
 This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
 
-![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/clss%20-%20diagrams.jpg)
+![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/class%20diagrams.jpg)
 
 ### ERD
 The following diagram contains the components that are used in the application, and the relation between them. It also contains inheritance of classes.

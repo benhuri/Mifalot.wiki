@@ -69,7 +69,7 @@ The following diagram contains the components that are used in the application, 
 * The server side is implemented by Json.
 * The DB is noSQL DB, implemented by Json and contains Users data, attendance of pupils and massages that added by the users.
 
-![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Deployment.jpg)
+![Deployment diagram](https://github.com/benhuri/Mifalot/blob/master/Docs/images/class%20diagrams.jpg)
 
 ### CRC Cards And Class Diagrams
 - CRC Cards:<br/>
@@ -102,6 +102,10 @@ The following diagram shows the interaction and the process between the coach, a
 The coach fill the attendance list that update the DB. The DB update the Report class(History table) and then the relevant management members and coaches get notification if needed.
 
 ![Sequence diagrams2](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram2%20-%20attendance%20list.jpg)
+
+- **Sharing experience:**<br/>
+
+![Sequence diagrams3](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram3%20-%20sharing%20experience.jpg)
 
 ### Persistence
 The application's data will be saved at Firebase's database, a real-time(NoSQL), cloud-hosted database. The data will be stored as JSON and synchronized in real-time to every connected client. We will build cross-platform app with iOS, Android, and web's SDKs, all of the clients share one real-time Database instance and automatically receive updates.

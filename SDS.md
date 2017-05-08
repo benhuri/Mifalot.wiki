@@ -80,7 +80,7 @@ These classes are implement the most of the requirements and many methods.<br/>
 
 - Class diagrams:
 
-This diagram is represent the function and attributes of the classes that needs to be in the application, and the relations between them.
+This diagram represents the functions and the attributes of the classes that would be in our application, The diagram also includes the relations between them, so we could see the exact inheritance between specific classes.
 
 ![Class diagrams](https://github.com/benhuri/Mifalot/blob/master/Docs/images/class%20diagrams.jpg)
 
@@ -101,9 +101,12 @@ The following diagram shows the interaction between the user, the login screen a
 The following diagram shows the interaction and the process between the coach, attendance list, the DB, the Reports and the Management.<br/>
 The coach fill the attendance list that update the DB. The DB update the Report class(History table) and then the relevant management members and coaches get notification if needed.
 
+
 ![Sequence diagrams2](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram2%20-%20attendance%20list.jpg)
 
 - **Sharing experience:**<br/>
+
+The following diagram shows the process of sharing an experience between all the coaches and the management members. 
 
 ![Sequence diagrams3](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram3%20-%20sharing%20experience.jpg)
 

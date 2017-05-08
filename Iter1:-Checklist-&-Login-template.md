@@ -1,7 +1,7 @@
 # Iteration 1 - Checklist & Login template
 
 ## Iteration Goals
-This iteration focuses on the administrative organization and infrastructure without product supply. The ZFR contains Checklist & Login template:
+This iteration focuses on the administrative organization and infrastructure without product supply. The MVP contains Checklist & Login template:
 
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**

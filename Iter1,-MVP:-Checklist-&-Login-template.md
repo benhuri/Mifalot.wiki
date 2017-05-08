@@ -23,7 +23,7 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 * Project Management Board - Iter1 - Start:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/MVP.jpg)
 
 * Project Management Board - Iter1 - Finish: **Not available yet - iteration still in progress.**
 

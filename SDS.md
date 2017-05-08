@@ -106,7 +106,8 @@ The coach fill the attendance list that update the DB. The DB update the Report 
 
 - **Sharing experience:**<br/>
 
-The following diagram shows the process of sharing an experience between all the coaches and the management members. 
+The following diagram shows the process of sharing an experience between all the coaches and the management members.
+The manager send the experience he wants to share, than it stored in database and sent as a push message. At this point, any user can see the experience and comment about it, 
 
 ![Sequence diagrams3](https://github.com/benhuri/Mifalot/blob/master/Docs/images/SequenceDiagram3%20-%20sharing%20experience.jpg)
 

@@ -5,6 +5,8 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**
+* US9: Presence - **Management members can view presence**
+* US9: Presence - **Update attendance list**
 * US10: Presence Checking - **Add presence features** 
 
 ## Team Roles

@@ -74,13 +74,15 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ### Process, Methods & Tools
 
-## Next [Iter1: Checklist & Login template](https://github.com/benhuri/Mifalot/wiki/Iter1,-MVP:-Checklist-&-Login-template#iteration-1---checklist--login-template) Planning
+## Next [Iter1: Checklist & Login template](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template) Planning
 
 In the next iteration, the following functionality will be finished:
  
 ### Iteration 1 - Checklist & Login template:
 * US6-8: Web user authentication - **Login page.**
 * US9: Presence - **Presence page creation**
+* US9: Presence - **Management members can view presence**
+* US9: Presence - **Update attendance list**
 * US10: Presence Checking - **Add presence features** 
 
 

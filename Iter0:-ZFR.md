@@ -92,5 +92,6 @@ In the next iteration, the following functionality will be finished:
 | - | ---------------- | ---------------------| --------------------- |
 | 1 |  Web user authentication | Check that the login page is ready and clear | Login page is ready and clear |
 | 2 | Presence | Pressing the save presence button | Pressing the save presence button will save the information for the pupils |
-| 3 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
-| 4 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |
+| 3 | Presence | Different management members trying to view presences after the coach has pressed the save presence button | Management members will be able to view presence list |
+| 4 | Presence Checking | **Checking** the apprentice presence check box | Checking in the presence check box saves the information about the presence of the apprentice |
+| 5 | Presence Checking | **Unchecking** the apprentice presence check box after it was accidentally checked | Unchecking in the presence check box updates the information about the presence of the apprentice |

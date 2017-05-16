@@ -78,8 +78,8 @@ In the next iteration, the following functionality will be finished:
 
 Moves from Iteration 1:
 
-US9: Presence - Management members can view presence
-US9: Presence - Update attendance list
+* US9: Presence - Management members can view presence
+* US9: Presence - Update attendance list
 
 
 | # |    User Story    |   Test description   |    Expected results   |

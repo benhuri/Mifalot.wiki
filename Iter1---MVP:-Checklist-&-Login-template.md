@@ -8,6 +8,9 @@ This iteration focuses on the administrative organization and infrastructure wit
 * US9: Presence - **Management members can view presence**
 * US9: Presence - **Update attendance list**
 * US10: Presence Checking - **Add presence features** 
+* Personal information - **Page template**
+* Experience (messages) - **Page template**
+* Home page - **Page template**
 
 ## Team Roles
 1. Scrum master - Dudi Hakakyan.
@@ -45,6 +48,20 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 
 ## Meeting Summaries
+
+The goals achieved in this Iteration are:
+
+* US6-8: Web user authentication - **Login page**
+* US9: Presence - **Presence page creation**
+* US10: Presence Checking - **Add presence features** 
+* Personal information - **Page template**
+* Experience (messages) - **Page template**
+* Home page - **Page template**
+
+During this Iteration we encountered difficulties in accessing to firebase database and therefore the following goals were transferred to the next iteration (iteration 2):
+
+* US9: Presence - **Management members can view presence**
+* US9: Presence - **Update attendance list**
 
 ## Retrospective
 

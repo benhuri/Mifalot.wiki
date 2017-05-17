@@ -22,6 +22,7 @@
 
 * [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#retrospective)
   * [Process, Methods and Tools](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#process-methods--tools)
+  * [Iteration quality](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#iteration-quality)
 
 * [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
@@ -115,7 +116,13 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here]()
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#project-management-board---iter1---end)
+
+### Iteration quality
+#### Design
+The interface is attractive and easy to use, as mentioned by the customer.<br/>
+The pages are responsively and fit either to a computer or to a smartphone.
+#### Database And Functionality
 
 ### Process, Methods & Tools
 

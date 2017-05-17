@@ -103,6 +103,12 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 * US9: Presence - **Management members can view presence**
 * US9: Presence - **Update attendance list**
 
+## Code review
+Usually, we are working on the code together.
+At this iteration we had one day that we should work separately and one of the team mates (Ben) had a problem with his drop-down menu. Dudi find the problem and added a link to external libraries like bootstrap jquery.
+Dudi could look at the commits and just found there the missing part after the Ben's code change, and he easily pointed on the problem and fixed it.
+This is the link to the commit: 7fb63933e0a7dd51e171486cb6befb8483f7b85c
+
 ## Documentation
 
 #### Manuals:

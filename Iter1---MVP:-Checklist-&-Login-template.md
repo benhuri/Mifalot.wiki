@@ -73,6 +73,17 @@ This iteration focuses on the administrative organization and infrastructure wit
  
 Total : 90 points
 
+## Meeting summary
+At 16/5/17 we had a meeting with Tomer Halperin, the costumer.
+We presented the app to Tomer and he was really excited.
+He said that the interface is really easy to use, it look great and attractive, and that we really satisfied him.
+There are some points that came after the meeting:
+* Any user should be under a team, and not the opposite as we thought to do.
+* Presence list report should be save with date, and the coach can send number of reports for every team, every date.
+* Presence list report should include the pupil number summary.
+* If it would be possible - Try to make 2 rooms for messages.
+* Not every message would be a push message.
+
 ## Documentation
 
 #### Manuals:

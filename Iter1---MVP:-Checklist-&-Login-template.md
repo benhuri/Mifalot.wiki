@@ -75,10 +75,10 @@ This iteration focuses on the administrative organization and infrastructure wit
 * Add an attendance list page - 10 points
 * Deploy initial admin's setting page with basic working functionalities- 20 points
 * Creating basic database tree - 20 points
-* Save messages on database - 30 points
+* Save manually teams and pupils on database - 10 points
 * Setting up the development environment - 10 points
  
-Total : 90 points
+Total : 70 points
 
 ## Meeting summary
 At 16/5/17 we had a meeting with Tomer Halperin, the costumer.
@@ -125,10 +125,16 @@ As mentioned before, the screen shot can be found [here.](https://github.com/ben
 ### Iteration quality
 #### Design
 The interface is attractive and easy to use, as mentioned by the customer.<br/>
-The pages are responsively and fit either to a computer or to a smartphone.
+The pages are responsively and fit either to a computer and to a smartphone.<br/>
+We should fix some features in the attendance list, so it would fit 100% to the client's requirements.
+ 
 #### Database And Functionality
+We started to maintain our app's database, and inserted some data and made some tests for validation.<br/>
+We had some small problems dealing with the data that stored in the database. We asked the practitioner for help, and we decided to delay it to the next iteration, so we could research for more materials.
 
-### Process, Methods & Tools
+#### Team Work
+At the beginning we decided to work together on the whole iteration, but we found it very difficult.<br/>
+To make the work easier, we decided to split the work to small tasks between the team's members. That work method improved the quality of the code and papers, and the efficiently of the work.   
 
 ## Next [Iter2: Report & Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management) Planning
 

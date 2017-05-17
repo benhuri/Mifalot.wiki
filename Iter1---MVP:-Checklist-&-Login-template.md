@@ -56,11 +56,11 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 ## Points Summary
 
-Add an attendance list page - 10 points
-Deploy initial admin's setting page with basic working functionalities- 20 points
-Creating basic database tree - 20 points
-Save messages on database - 30 points
-Setting up the development environment - 10 points
+* Add an attendance list page - 10 points
+* Deploy initial admin's setting page with basic working functionalities- 20 points
+* Creating basic database tree - 20 points
+* Save messages on database - 30 points
+* Setting up the development environment - 10 points
  
 Total : 90 points
 

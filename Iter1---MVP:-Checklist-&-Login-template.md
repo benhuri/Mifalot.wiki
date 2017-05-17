@@ -1,5 +1,23 @@
 # Iteration 1 - Checklist & Login template
 
+## Table of Contents
+* [Iteration Goals](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#iteration-goals)
+
+* [Team Roles](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#team-roles)
+
+* [Task Management](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#task-management)
+  * [issues and boards](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#links-to-issues-and-boards)
+  * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#total-estimation)
+  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#screen-shots)
+
+* [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#documentation)
+
+* [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#deployment)
+
+* [Meeting Summaries](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summaries)
+
+* [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#initial-test-planretrospective)
+
 ## Iteration Goals
 This iteration focuses on the administrative organization and infrastructure without product supply. The MVP contains Checklist & Login template:
 

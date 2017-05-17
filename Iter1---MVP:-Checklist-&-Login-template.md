@@ -65,8 +65,6 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/after.jpg)
 
-* Project Management Board - Iter1 - Finish: **Not available yet - iteration still in progress.**
-
 ## CRC Cards And Class Diagrams
 * Reference to CRC Cards and Class Diagram you can find [here](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
 

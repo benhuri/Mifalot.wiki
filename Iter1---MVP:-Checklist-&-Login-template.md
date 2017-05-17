@@ -120,9 +120,9 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 In the next iteration, the following functionality will be finished:
  
 ### Iteration 2 - Report & Management:
-US12: Presence Report - Pupil's history of attendance table
-US11: Presence alert - Message of missing pupil for few times in a row
-User Management - Add or remove users
+* US12: Presence Report - Pupil's history of attendance table
+* US11: Presence alert - Message of missing pupil for few times in a row
+* User Management - Add or remove users
 
 ### Moves from Iteration 1:
 * US9: Presence - Management members can view presence

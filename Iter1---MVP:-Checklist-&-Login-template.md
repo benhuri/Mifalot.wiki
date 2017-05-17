@@ -18,10 +18,11 @@
 
 * [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#deployment)
 
-* [Meeting Summaries](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summaries)
+* [Meeting summary](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summary)
 
 * [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#retrospective)
 
+* [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
 
 ## Iteration Goals
@@ -60,7 +61,7 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 * Project Management Board - Iter1 - Finish: **Not available yet - iteration still in progress.**
 
-### CRC Cards And Class Diagrams
+## CRC Cards And Class Diagrams
 * Reference to CRC Cards and Class Diagram you can find [here](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
 
 ## Points Summary

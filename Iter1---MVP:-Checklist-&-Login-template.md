@@ -52,11 +52,11 @@ This iteration focuses on the administrative organization and infrastructure wit
 #### Total Estimation
 #### Screen shots
 
-* Project Management Board - Iter1 - Start:
+##### Project Management Board - Iter1 - Start:
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/MVP%20-%20Board.jpg)
 
-* Project Management Board - Iter1 - End:
+##### Project Management Board - Iter1 - End:
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/after.jpg)
 
@@ -114,6 +114,8 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 * **Password:** mifalot 
 
 ## Retrospective
+### End of Iteration's Screen shot:
+As mentioned before, the screen shot can be found [here]()
 
 ### Process, Methods & Tools
 

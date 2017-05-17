@@ -47,8 +47,9 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 [Mifalot-app](https://application-d2061.firebaseapp.com/)
 
 #### Use the following details to connect and check our app:
-* **User-name:** 1234
-* **Password:** mifalot 
+* **User-name:** guest@gmail.com
+* **Password:** mifalot
+
 
 ## Meeting Summaries
 

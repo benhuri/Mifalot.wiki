@@ -125,6 +125,6 @@ In the next iteration, the following functionality will be finished:
 * US11: Presence alert - Message of missing pupil for few times in a row
 * User Management - Add or remove users
 
-### Moves from Iteration 1:
+### Moved from Iteration 1:
 * US9: Presence - Management members can view presence
 * US9: Presence - Update attendance list

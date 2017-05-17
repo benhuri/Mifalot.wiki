@@ -16,6 +16,8 @@
 
 * [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#documentation)
 
+* [Code review](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#code-review)
+
 * [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#deployment)
 
 * [Meeting summary](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summary)

@@ -53,8 +53,9 @@ Moves from Iteration 1:
 [Mifalot-app](https://application-d2061.firebaseapp.com/)
 
 #### Use the following details to connect and check our app:
-* **User-name:** 1234
-* **Password:** mifalot 
+* **User-name:** guest@gmail.com
+* **Password:** mifalot
+
 
 
 ## Meeting Summaries

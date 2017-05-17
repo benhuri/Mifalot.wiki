@@ -84,23 +84,6 @@ There are some points that came after the meeting:
 * If it would be possible - Try to make 2 rooms for messages.
 * Not every message would be a push message.
 
-## Documentation
-
-#### Manuals:
-[User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
-[Developers-Manual](https://github.com/benhuri/Mifalot/wiki/Developer-Manual)
-
-## Deployment
-[Mifalot-app](https://application-d2061.firebaseapp.com/)
-
-#### Use the following details to connect and check our app:
-* **User-name:** 1234
-* **Password:** mifalot 
-
-
-
-## Meeting Summaries
-
 The goals achieved in this Iteration are:
 
 * US6-8: Web user authentication - **Login page**
@@ -114,6 +97,19 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 
 * US9: Presence - **Management members can view presence**
 * US9: Presence - **Update attendance list**
+
+## Documentation
+
+#### Manuals:
+[User Manual](https://github.com/benhuri/Mifalot/wiki/User-Manual)<br/>
+[Developers-Manual](https://github.com/benhuri/Mifalot/wiki/Developer-Manual)
+
+## Deployment
+[Mifalot-app](https://application-d2061.firebaseapp.com/)
+
+#### Use the following details to connect and check our app:
+* **User-name:** 1234
+* **Password:** mifalot 
 
 ## Retrospective
 

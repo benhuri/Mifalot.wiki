@@ -10,6 +10,10 @@
   * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#total-estimation)
   * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#screen-shots)
 
+* [Cards & Diagrams](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#crc-cards-and-class-diagrams)
+
+* [Points Summary](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#points-summary)
+
 * [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#documentation)
 
 * [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#deployment)
@@ -17,6 +21,8 @@
 * [Meeting Summaries](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summaries)
 
 * [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#retrospective)
+
+
 
 ## Iteration Goals
 This iteration focuses on the administrative organization and infrastructure without product supply. The MVP contains Checklist & Login template:
@@ -53,6 +59,9 @@ This iteration focuses on the administrative organization and infrastructure wit
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/after.jpg)
 
 * Project Management Board - Iter1 - Finish: **Not available yet - iteration still in progress.**
+
+### CRC Cards And Class Diagrams
+* Reference to CRC Cards and Class Diagram you can find [here](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
 
 ## Points Summary
 

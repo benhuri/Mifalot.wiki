@@ -120,7 +120,7 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#project-management-board---iter1---start)
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#project-management-board---iter1---end)
 
 ### Iteration quality
 #### Design

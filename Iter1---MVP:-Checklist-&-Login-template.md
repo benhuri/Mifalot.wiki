@@ -53,7 +53,7 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 ## Task Management
 
-#### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
+#### links to [issues](https://github.com/benhuri/Mifalot/milestone/2) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
 #### Screen shots
 
@@ -71,7 +71,7 @@ This iteration focuses on the administrative organization and infrastructure wit
 ## Points Summary
 
 * Add an attendance list page - 10 points
-* Deploy initial admin's setting page with basic working functionalities- 20 points
+* Deploy initial admin's setting page with basic working functionalities - 20 points
 * Creating basic database tree - 20 points
 * Save manually teams and pupils on database - 10 points
 * Setting up the development environment - 10 points
@@ -113,8 +113,8 @@ During this Iteration we encountered difficulties in accessing to firebase datab
 [Mifalot-app](https://application-d2061.firebaseapp.com/)
 
 #### Use the following details to connect and check our app:
-* **User-name:** 1234
-* **Password:** mifalot 
+* **User-name:** guest@gmail.com
+* **Password:** mifalot
 
 ## Retrospective
 ### End of Iteration's Screen shot:

@@ -28,7 +28,7 @@
     * [Design](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#design)
     * [Database And Functionality](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#database-and-functionality)
     * [Team Work](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#team-work)
-  
+    *[Lecture Implementation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#lecture-implementation)
 
 * [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 

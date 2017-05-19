@@ -144,9 +144,11 @@ At the beginning we decided to work together on the whole iteration, but we foun
 To make the work easier, we decided to split the work to small tasks between the team's members. That work method improved the quality of the code and papers, and the efficiently of the work.
 
 ### Lecture implementation
-At the login page we implemented end-to-end function.
-We have a database (firebase) and there we stored some emails and passwords so we can check it really works.
-After lots of reading and testings we succeeded to login with a default email that we stored in the database.
+At the attendance check list's page we implemented end-to-end function.
+We have a database (firebase) and there we stored some team names and pupil names so we can check it really works.
+Before a connection to the database, we imagined a fake database so we could test if the page works well.
+We entered fictive team names and pupil names and we saw it works well, then we can continue to the next step - a real contention to the the database.
+In the message section, we succeeded working with the database. After lots of reading and testings we succeeded to login with a default email that we stored in the database.
 Now we also have the option to register to the app, and the next step would be creating an admin that would be able to approve users.      
 
 ## Next [Iter2: Report & Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management) Planning

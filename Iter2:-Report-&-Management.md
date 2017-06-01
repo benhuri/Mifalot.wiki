@@ -37,11 +37,11 @@ Moves from Iteration 1:
 
 * Project Management Board - Iter2 - Start:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/ITER2_Before.jpg)
 
 * Project Management Board - Iter2 - Finish:
  
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/ITER2_After.jpg)
 
 ## Documentation
 

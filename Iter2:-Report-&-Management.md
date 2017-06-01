@@ -1,7 +1,8 @@
 # Iteration 2 - Report & Management
 
 ## Iteration Goals
-The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Release), the first iteration, focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
+The second iteration focuses on the most important thing in this app - reports.
+The management members and the coaches should see the presence list after its being sent. 
 
 1. List of User Stories that are sorted by the customer needs and divided by rounds.
 2. Exploring the necessary development tools: <br/> 

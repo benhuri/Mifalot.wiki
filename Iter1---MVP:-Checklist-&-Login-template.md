@@ -31,6 +31,8 @@
 
 * [Lecture Implementation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#lecture-implementation)
 
+* [Tools](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#process-methods--tools)
+
 * [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
 
@@ -52,13 +54,6 @@ This iteration focuses on the administrative organization and infrastructure wit
 3. Dev. Stakeholder - Kfir Cohen.
 4. Architecture designer - Matan Ankona.
 4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
-
-## Process, Methods & Tools
-
-We use what we have learned in the course:
-We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
-We have learned how to connect the database and how to work with this new environment and language.  
-
 
 ## Task Management
 
@@ -155,7 +150,14 @@ We have a database (firebase) and there we stored some team names and pupil name
 Before a connection to the database, we imagined a fake database so we could test if the page works well.
 We entered fictive team names and pupil names and we saw it works well, then we can continue to the next step - a real contention to the the database.
 In the message section, we succeeded working with the database. After lots of reading and testings we succeeded to login with a default email that we stored in the database.
-Now we also have the option to register to the app, and the next step would be creating an admin that would be able to approve users.      
+Now we also have the option to register to the app, and the next step would be creating an admin that would be able to approve users.
+
+
+## Process, Methods & Tools
+
+We use what we have learned in the course:
+We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
+We have learned how to connect the database and how to work with this new environment and language.        
 
 ## Next [Iter2: Report & Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management) Planning
 

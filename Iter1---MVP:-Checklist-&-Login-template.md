@@ -33,6 +33,8 @@
 
 * [Tools](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#process-methods--tools)
 
+* [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#Risks-treatment)
+
 * [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
 
@@ -157,7 +159,17 @@ Now we also have the option to register to the app, and the next step would be c
 
 We use what we have learned in the course:
 We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
-We have learned how to connect the database and how to work with this new environment and language.        
+We have learned how to connect the database and how to work with this new environment and language.
+
+## Risks treatment
+1. Requirements changes by the client - We had some meetings. Tomer asked for some changes, we told him which are be available and which are not, so we asked him to be specific in the most important changes he need.
+We summarize all the changes and really did the most relevant one in the short time we had.
+2. Application load - Great work with good algorithms made us achieve a great preforms.
+3. Lack of knowledge of developments software - Lots of reading on internet and talking with Yaacov really improve us and our knowledge with angular2. We become an experts.
+4. Unfamiliarity with the development environment - Pretty the same as above.
+5. Unsatisfied client - We talked to Tomer every week to be sure he likes the app. Tomer was really impressed and we become really close so we felt open to talk about every needs in the app.
+6. Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
+7. Lower app performance as a result of operation updates - We still waiting to finish the app to see how we can deal with it, and if we need.       
 
 ## Next [Iter2: Report & Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management) Planning
 

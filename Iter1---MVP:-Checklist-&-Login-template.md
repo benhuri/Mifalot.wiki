@@ -53,6 +53,12 @@ This iteration focuses on the administrative organization and infrastructure wit
 4. Architecture designer - Matan Ankona.
 4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
 
+## Process, Methods & Tools
+
+We use what we have learned in the course:
+We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
+We have learned how to connect the database and how to work with this new environment and language.  
+
 
 ## Task Management
 

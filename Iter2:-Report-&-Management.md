@@ -33,7 +33,7 @@
 
 * [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#risks-treatment)
 
-* [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
+* [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#next-iter3-experiences-planning)
 
 ## Iteration Goals
 The second iteration focuses on the most important thing in this app - reports.

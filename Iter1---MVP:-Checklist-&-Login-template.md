@@ -61,6 +61,9 @@ This iteration focuses on the administrative organization and infrastructure wit
 
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/2) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
+
+2 weeks
+
 #### Screen shots
 
 ##### Project Management Board - Iter1 - Start:

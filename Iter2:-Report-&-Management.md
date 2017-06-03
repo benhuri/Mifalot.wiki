@@ -72,6 +72,9 @@ Moved from Iteration 1:
  
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/ITER2_After.jpg)
 
+## CRC Cards And Class Diagrams
+* Reference to CRC Cards and Class Diagram you can find [here](https://github.com/benhuri/Mifalot/wiki/SDS#crc-cards-and-class-diagrams)
+
 ## Documentation
 
 #### Manuals:

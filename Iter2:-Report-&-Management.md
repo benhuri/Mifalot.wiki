@@ -177,19 +177,3 @@ In the next iteration, the following functionality will be finished:
 * US3: Update experience - **Update messages ability**
 * US4: Comment on experience - **Comment on messages ability**
 * US5: Read experience - **Read messages ability**
-
-### Test scenarios: 
-
-| # |    User Story    |   Test description   |    Expected results   |
-| - | ---------------- | ---------------------| --------------------- |
-| 1 | Add Experience | Adding an experience from a specific workout | The experience will be added to other shared experiences |
-| 2 | Add Experience | Access shared experiences **after** adding a new experience | The new experience will be found among other shared experiences |
-| 3 | Add Experience | Access shared experiences **from different users** after adding a new experience | The user will be able to see the new experience among other shared experiences |
-| 4 | Update Experience | Editing information of a user-shared experience | The edited information will be updated and saved |
-| 5 | Update Experience | Editing information of **another** user-shared experience | Editing attempt will be blocked |
-| 6 | Read Experience | Access to the pool of experiences and reading an experience | Reading the experience successfully |
-| 7 | Comment On Experience | Enter the experience and add a comment | The comment will be successfully added to the rest of the experience responses |
-| 8 | Comment On Experience | Enter the experience **after** a new comment was added | The new response will appear among the rest of the experience responses to all users |
-| 9 | Remove Experience | Access to some experience and delete it | The experience no longer appears in the app |
-| 10 | Remove Experience | Access to shared experiences from different users **after some experience was deleted** | The experience no longer appears in the app |
-| 11 | Remove Experience | Access to some experience **of another user** and try to delete it | The deletion attempt will be rejected or the delete option will not appear |

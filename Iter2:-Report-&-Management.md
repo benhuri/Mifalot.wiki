@@ -47,13 +47,81 @@ Moved from Iteration 1:
 * **User-name:** guest@gmail.com
 * **Password:** mifalot
 
+## Points Summary
 
+* Add an presence list page - 10 points
+* Get data from database - 20 points
+* Show presence list to all authorized users - 15 points
+* Update to relevant teams and pupils - 10 points
+ 
+Total : 55 points
 
-## Meeting Summaries
+## Meeting summary
+At 30/5/17 we had a meeting with Tomer Halperin, the costumer.
+We presented the app (after the changes he asked for 2 weeks ago) to Tomer and he was really excited.
+He said that the interface is really easy to use, it look great and attractive, and that we really satisfied him.
+He also said that the changes he asked for are looking great now...
+There are some points that came after the meeting the previous meeting, we show it to Tomer so he could say if it's ok now:
+* Any user should be under a team, and not the opposite as we thought to do - Done at database.
+* Presence list report should be save with date, and the coach can send number of reports for every team, every date - Done, we are still talking about several reports at one date.
+* Presence list report should include the pupil number summary - Isn't possible for now, we would try to change it at the next iteration.
+* If it would be possible - Try to make 2 rooms for messages - Done, even more than 2 rooms.
+* Not every message would be a push message - Still working on it.
+
+Tomer also asked for monthly report with all the presence lists at this week - We told him it wouldn't be possible at the short time we have.
+
+The goals achieved in this Iteration are:
+* US12: Presence Report - **Pupil's history of attendance table**
+* US11: Presence alert - **Message of missing pupil for few times in a row**
+* User Management - **Add or remove users**
+
+Moved from Iteration 1:
+* US9: Presence - **Management members can view presence**
+* US9: Presence - **Update attendance list**
+
 
 ## Retrospective
+### End of Iteration's Screen shot:
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#project-management-board---iter1---end)
 
-### Process, Methods & Tools
+### Iteration quality
+#### Design
+The interface is attractive and easy to use, as mentioned by the customer.<br/>
+The pages are responsively and fit either to a computer and to a smartphone.<br/>
+We should fix some features in the attendance list, so it would fit 100% to the client's requirements.
+ 
+#### Database And Functionality
+We started to maintain our app's database, and inserted some data and made some tests for validation.<br/>
+We had some small problems dealing with the data that stored in the database. We asked the practitioner for help, and we decided to delay it to the next iteration, so we could research for more materials.
+
+#### Team Work
+At the beginning we decided to work together on the whole iteration, but we found it very difficult.<br/>
+To make the work easier, we decided to split the work to small tasks between the team's members. That work method improved the quality of the code and papers, and the efficiently of the work.
+
+### Lecture implementation
+At the attendance check list's page we implemented end-to-end function.
+We have a database (firebase) and there we stored some team names and pupil names so we can check it really works.
+Before a connection to the database, we imagined a fake database so we could test if the page works well.
+We entered fictive team names and pupil names and we saw it works well, then we can continue to the next step - a real contention to the the database.
+In the message section, we succeeded working with the database. After lots of reading and testings we succeeded to login with a default email that we stored in the database.
+Now we also have the option to register to the app, and the next step would be creating an admin that would be able to approve users.
+
+
+## Process, Methods & Tools
+
+We use what we have learned in the course:
+We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
+We have learned how to connect the database and how to work with this new environment and language.
+
+## Risks treatment
+1. Requirements changes by the client - We had some meetings. Tomer asked for some changes, we told him which are be available and which are not, so we asked him to be specific in the most important changes he need.
+We summarize all the changes and really did the most relevant one in the short time we had.
+2. Application load - Great work with good algorithms made us achieve a great preforms.
+3. Lack of knowledge of developments software - Lots of reading on internet and talking with Yaacov really improve us and our knowledge with angular2. We become an experts.
+4. Unfamiliarity with the development environment - Pretty the same as above.
+5. Unsatisfied client - We talked to Tomer every week to be sure he likes the app. Tomer was really impressed and we become really close so we felt open to talk about every needs in the app.
+6. Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
+7. Lower app performance as a result of operation updates - We still waiting to finish the app to see how we can deal with it, and if we need.  
 
 ## Next [Iter3: Experiences](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences) Planning
 

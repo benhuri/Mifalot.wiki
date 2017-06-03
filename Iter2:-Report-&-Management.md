@@ -10,7 +10,7 @@
   * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#total-estimation)
   * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#screen-shots)
 
-* [Points Summary]https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#points-summary)
+* [Points Summary](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#points-summary)
 
 * [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#documentation)
 

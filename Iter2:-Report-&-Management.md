@@ -82,21 +82,22 @@ Moved from Iteration 1:
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#project-management-board---iter1---end)
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#screen-shots)
 
 ### Iteration quality
 #### Design
 The interface is attractive and easy to use, as mentioned by the customer.<br/>
 The pages are responsively and fit either to a computer and to a smartphone.<br/>
-We should fix some features in the attendance list, so it would fit 100% to the client's requirements.
+All the pages are done now at the design perspective.
  
 #### Database And Functionality
-We started to maintain our app's database, and inserted some data and made some tests for validation.<br/>
-We had some small problems dealing with the data that stored in the database. We asked the practitioner for help, and we decided to delay it to the next iteration, so we could research for more materials.
+We learned how to work with the database and now all the fake database was omitted, and we inserted the real database.<br/>
+We checked that the database is really working by insert manually teams and pupils.
+After we connected all database by functions - We are going to insert all the real teams and pupils to the database.
 
 #### Team Work
-At the beginning we decided to work together on the whole iteration, but we found it very difficult.<br/>
-To make the work easier, we decided to split the work to small tasks between the team's members. That work method improved the quality of the code and papers, and the efficiently of the work.
+We took a whole one week to work together on the app and the functionalities and we found it really effective and productive.<br/>
+We helped each other, and we split to 2 groups, onr group on design and the second on connection to database with functions.
 
 ### Lecture implementation
 At the attendance check list's page we implemented end-to-end function.

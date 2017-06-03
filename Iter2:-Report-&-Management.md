@@ -59,6 +59,9 @@ Moved from Iteration 1:
 
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
+
+2 weeks
+
 #### Screen shots
 
 * Project Management Board - Iter2 - Start:

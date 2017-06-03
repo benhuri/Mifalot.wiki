@@ -4,33 +4,23 @@
 The second iteration focuses on the most important thing in this app - reports.
 The management members and the coaches should see the presence list after its being sent. 
 
-1. List of User Stories that are sorted by the customer needs and divided by rounds.
-2. Exploring the necessary development tools: <br/> 
-   * Display Prototype.<br/> 
-   * Start using the version control system.<br/> 
-   * Preliminary.
-3. documentation.
-4. The first round will be designed in the Scrum method.
+* US12: Presence Report - **Pupil's history of attendance table**
+* US11: Presence alert - **Message of missing pupil for few times in a row**
+* User Management - **Add or remove users**
+
+Moved from Iteration 1:
+* US9: Presence - **Management members can view presence**
+* US9: Presence - **Update attendance list**
 
 ## Team Roles
-1. Scrum master - Dudi Hakakyan.
+1. Scrum master - Dudi Hakakyan, Kfir cohen.
 2. Product owner - Ben Huri.
-3. Dev. Stakeholder - Kfir Cohen.
+3. Dev. Stakeholder -  Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
 4. Architecture designer - Matan Ankona.
 4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
 
 
 ## Task Management
-
-
-### Iteration 2 - Report & Management:
-* US12: Presence Report - **Pupil's history of attendance table**
-* US11: Presence alert - **Message of missing pupil for few times in a row**
-* User Management - **Add or remove users**
-
-Moves from Iteration 1:
-* US9: Presence - **Management members can view presence**
-* US9: Presence - **Update attendance list**
 
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation

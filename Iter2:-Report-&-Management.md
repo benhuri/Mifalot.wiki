@@ -1,41 +1,39 @@
 # Iteration 2 - Report & Management
 
 ## Table of Contents
-* [Iteration Goals](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#iteration-goals)
+* [Iteration Goals](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#iteration-goals)
 
-* [Team Roles](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#team-roles)
+* [Team Roles](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#team-roles)
 
-* [Task Management](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#task-management)
-  * [issues and boards](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#links-to-issues-and-boards)
-  * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#total-estimation)
-  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#screen-shots)
+* [Task Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#task-management)
+  * [issues and boards](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#links-to-issues-and-boards)
+  * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#total-estimation)
+  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#screen-shots)
 
-* [Cards & Diagrams](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#crc-cards-and-class-diagrams)
+* [Points Summary]https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#points-summary)
 
-* [Points Summary](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#points-summary)
+* [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#documentation)
 
-* [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#documentation)
+* [Code review](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#code-review)
 
-* [Code review](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#code-review)
+* [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#deployment)
 
-* [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#deployment)
+* [Meeting summary](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#meeting-summary)
 
-* [Meeting summary](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#meeting-summary)
+* [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#retrospective)
+  * [End of Iteration](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#end-of-iterations-screen-shot)
+  * [Iteration quality](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#iteration-quality)
+    * [Design](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#design)
+    * [Database And Functionality](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#database-and-functionality)
+    * [Team Work](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#team-work)
 
-* [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#retrospective)
-  * [End of Iteration](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#end-of-iterations-screen-shot)
-  * [Iteration quality](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#iteration-quality)
-    * [Design](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#design)
-    * [Database And Functionality](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#database-and-functionality)
-    * [Team Work](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#team-work)
+* [Lecture Implementation](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#lecture-implementation)
 
-* [Lecture Implementation](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#lecture-implementation)
+* [Tools](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#process-methods--tools)
 
-* [Tools](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#process-methods--tools)
+* [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#risks-treatment)
 
-* [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#risks-treatment)
-
-* [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
+* [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
 ## Iteration Goals
 The second iteration focuses on the most important thing in this app - reports.

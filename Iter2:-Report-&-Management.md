@@ -143,12 +143,12 @@ We took a whole one week to work together on the app and the functionalities and
 We helped each other, and we split to 2 groups, onr group on design and the second on connection to database with functions.
 
 ### Lecture implementation
-At the attendance check list's page we implemented end-to-end function.
-We have a database (firebase) and there we stored some team names and pupil names so we can check it really works.
-Before a connection to the database, we imagined a fake database so we could test if the page works well.
-We entered fictive team names and pupil names and we saw it works well, then we can continue to the next step - a real contention to the the database.
-In the message section, we succeeded working with the database. After lots of reading and testings we succeeded to login with a default email that we stored in the database.
-Now we also have the option to register to the app, and the next step would be creating an admin that would be able to approve users.
+
+There few things we have learned at the lecture, for example:
+Lecture 5 - Evaluation and planning, we have talked on few things that assisted us in this iteration:
+Presenting main scenario that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.
+We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organize the main scenarios and realize them better.
+In addition, to realize the continuation of the activity and decide what are the actions that we are going to take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.
 
 
 ## Process, Methods & Tools

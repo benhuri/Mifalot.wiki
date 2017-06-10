@@ -11,6 +11,12 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 3. documentation.
 4. The first round will be designed in the Scrum method.
 
+* US1: Add experience - **Send messages ability**
+* US2: Remove experience - **Remove messages ability**
+* US3: Update experience - **Update messages ability**
+* US4: Comment on experience - **Comment on messages ability**
+* US5: Read experience - **Read messages ability**
+
 ## Team Roles
 1. Scrum master - Dudi Hakakyan.
 2. Product owner - Ben Huri.
@@ -21,16 +27,6 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ## Task Management
 
-### Iteration 3 - Experiences:
-* US1: Add experience - **Send messages ability**
-* US2: Remove experience - **Remove messages ability**
-* US3: Update experience - **Update messages ability**
-* US4: Comment on experience - **Comment on messages ability**
-* US5: Read experience - **Read messages ability**
-
-### Iteration 4 - Testing & Login logic:
-* US6-8: Web user authentication - **Login logic.**
-* Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
 #### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
@@ -72,4 +68,3 @@ In the next iteration, the following functionality will be finished:
 ### Iteration 4 - Testing & Login logic:
 * US6-8: Web user authentication - **Login logic.**
 * Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
-

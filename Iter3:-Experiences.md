@@ -73,10 +73,3 @@ In the next iteration, the following functionality will be finished:
 * US6-8: Web user authentication - **Login logic.**
 * Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
-
-### Test scenarios: 
-
-| # |    User Story    |   Test description   |    Expected results   |
-| - | ---------------- | ---------------------| --------------------- |
-| 1 |  Web user authentication | Perform login attempts with **correct** user information | Login successfully to the system |
-| 2 |  Web user authentication | Perform login attempts with **incorrect** user information | Failed to connect to the system and displayed an appropriate error message |

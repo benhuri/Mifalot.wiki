@@ -1,15 +1,12 @@
 # Iteration 3 - Experiences
 
 ## Iteration Goals
-The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Release), the first iteration, focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
+The 'Mifalot' project will be develop by few rounds. Iteration 3 would focus on messages.
+We would like to enable few things:
 
-1. List of User Stories that are sorted by the customer needs and divided by rounds.
-2. Exploring the necessary development tools: <br/> 
-   * Display Prototype.<br/> 
-   * Start using the version control system.<br/> 
-   * Preliminary.
-3. documentation.
-4. The first round will be designed in the Scrum method.
+1. Let users talk in between in them in chat rooms
+2. Let users add new rooms so they can talk there on specific things.
+3. Let users delete irrelevant rooms.
 
 * US1: Add experience - **Send messages ability**
 * US2: Remove experience - **Remove messages ability**

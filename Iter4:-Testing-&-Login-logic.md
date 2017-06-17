@@ -69,11 +69,11 @@ We would like to enable few things:
 
 * Project Management Board - Iter3 - Start:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter4_Before.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_Before.jpg)
 
 * Project Management Board - Iter3 - Finish:
  
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter4_After.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_After.jpg)
 
 ## Documentation
 

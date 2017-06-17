@@ -1,15 +1,55 @@
 # Iteration 4 - Testing & Login logic
 
-## Iteration Goals
-The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Release), the first iteration, focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
+## Table of Contents
+* [Iteration Goals](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#iteration-goals)
 
-1. List of User Stories that are sorted by the customer needs and divided by rounds.
-2. Exploring the necessary development tools: <br/> 
-   * Display Prototype.<br/> 
-   * Start using the version control system.<br/> 
-   * Preliminary.
-3. documentation.
-4. The first round will be designed in the Scrum method.
+* [Team Roles](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#team-roles)
+
+* [Task Management](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#task-management)
+  * [issues and boards](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#links-to-issues-and-boards)
+  * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#total-estimation)
+  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#screen-shots)
+
+* [Cards & Diagrams](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#crc-cards-and-class-diagrams)
+
+* [Documentation](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#documentation)
+
+* [Code review](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#code-review)
+
+* [Deployment](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#deployment)
+
+* [Points Summary](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#points-summary)
+
+* [Meeting summary](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#meeting-summary)
+
+* [Retrospective](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#retrospective)
+  * [End of Iteration](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#end-of-iterations-screen-shot)
+  * [Iteration quality](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#iteration-quality)
+    * [Design](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#design)
+    * [Database And Functionality](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#database-and-functionality)
+    * [Team Work](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#team-work)
+
+* [Lecture Implementation](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#lecture-implementation)
+
+* [Tools](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#process-methods--tools)
+
+* [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#risks-treatment)
+
+* [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#next-iter3-experiences-planning)
+
+## Iteration Goals
+The 'Mifalot' project will be develop by few rounds. Iteration 3 would focus on messages.
+We would like to enable few things:
+
+1. Let users talk in between in them in chat rooms
+2. Let users add new rooms so they can talk there on specific things.
+3. Let users delete irrelevant rooms.
+
+* US1: Add experience - **Send messages ability**
+* US2: Remove experience - **Remove messages ability**
+* US3: Update experience - **Update messages ability**
+* US4: Comment on experience - **Comment on messages ability**
+* US5: Read experience - **Read messages ability**
 
 ## Team Roles
 1. Scrum master - Dudi Hakakyan.
@@ -21,21 +61,19 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 ## Task Management
 
-### Iteration 4 - Testing & Login logic:
-* US6-8: Web user authentication - **Login logic.**
-* Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
 
-#### links to [issues](https://github.com/benhuri/Mifalot/milestone/1) and [boards](https://github.com/benhuri/Mifalot/projects/1)
+#### links to [issues](https://github.com/benhuri/Mifalot/milestone/4) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
+2 Weeks.
 #### Screen shots
 
-* Project Management Board - Iter4 - Start:
+* Project Management Board - Iter3 - Start:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_Before.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_Before.jpg)
 
-* Project Management Board - Iter4 - Finish:
+* Project Management Board - Iter3 - Finish:
  
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/Tasks_printScreen_After.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_After.jpg)
 
 ## Documentation
 
@@ -50,9 +88,62 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 * **User-name:** guest@gmail.com
 * **Password:** mifalot
 
+ 
 
-## Meeting Summaries
+## Points Summary
+
+* Add messages button - 5 points
+* Add chat option - 10 points
+* Store messages data on DB - 15 points
+* Get messages from data - 15 points
+* Add option to add and delete chat rooms - 30 points
+ 
+Total : 75 points
+
+## Meeting summary
+We had a telephonic meeting this time due to the upcoming global meeting that we have soon.
+Tomer was really satisfied from the app.
+He said that the messages look great and it's really easy to use.  
+We told him that the push massages aren't working 100% for cellphones but it's working great with any browser.
+
+The goals achieved in this Iteration are:
+* US12: Presence Report - **Pupil's history of attendance table**
+* US11: Presence alert - **Message of missing pupil for few times in a row**
+* User Management - **Add or remove users**
+
+
+
 
 ## Retrospective
+### End of Iteration's Screen shot:
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#screen-shots)
 
-### Process, Methods & Tools
+### Iteration quality
+#### Design
+The interface is attractive and easy to use, as mentioned by the customer.<br/>
+The pages are responsively and fit either to a computer and to a smartphone.<br/>
+All the pages are done now at the design perspective.
+ 
+#### Database And Functionality
+We learned how to work with the database and now all the fake database was omitted, and we inserted the real database.<br/>
+We checked that the database is really working by insert manually teams and pupils.
+After we connected all database by functions - We are going to insert all the real teams and pupils to the database.
+
+#### Team Work
+We took a whole one week to work together on the app and the functionalities and we found it really effective and productive.<br/>
+We helped each other, and we split to 2 groups, onr group on design and the second on connection to database with functions.
+
+### Lecture implementation
+
+There few things we have learned at the lecture, for example:
+Lecture 5 - Evaluation and planning, we have talked on few things that assisted us in this iteration:
+Presenting main scenario that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.
+We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organize the main scenarios and realize them better.
+In addition, to realize the continuation of the activity and decide what are the actions that we are going to take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.
+
+
+## Process, Methods & Tools
+
+We use what we have learned in the course:
+We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
+We have learned how to connect the database and how to work with this new environment and language.

@@ -55,40 +55,31 @@ We would like to enable few things:
 
 ## Points Summary
 
-* Add an presence list page - 10 points
-* Get data from database - 20 points
-* Show presence list to all authorized users - 15 points
-* Update to relevant teams and pupils - 10 points
+* Add messages button - 5 points
+* Add chat option - 10 points
+* Store messages data on DB - 15 points
+* Get messages from data - 15 points
+* Add option to add and delete chat rooms - 30 points
  
-Total : 55 points
+Total : 75 points
 
 ## Meeting summary
-At 30/5/17 we had a meeting with Tomer Halperin, the costumer.
-We presented the app (after the changes he asked for 2 weeks ago) to Tomer and he was really excited.
-He said that the interface is really easy to use, it look great and attractive, and that we really satisfied him.
-He also said that the changes he asked for are looking great now...
-There are some points that came after the meeting the previous meeting, we show it to Tomer so he could say if it's ok now:
-* Any user should be under a team, and not the opposite as we thought to do - Done at database.
-* Presence list report should be save with date, and the coach can send number of reports for every team, every date - Done, we are still talking about several reports at one date.
-* Presence list report should include the pupil number summary - Isn't possible for now, we would try to change it at the next iteration.
-* If it would be possible - Try to make 2 rooms for messages - Done, even more than 2 rooms.
-* Not every message would be a push message - Still working on it.
-
-Tomer also asked for monthly report with all the presence lists at this week - We told him it wouldn't be possible at the short time we have.
+We had a telephonic meeting this time due to the upcoming global meeting that we have soon.
+Tomer was really satisfied from the app.
+He said that the messages look great and it's really easy to use.  
+We told him that the push massages aren't working 100% for cellphones but it's working great with any browser.
 
 The goals achieved in this Iteration are:
 * US12: Presence Report - **Pupil's history of attendance table**
 * US11: Presence alert - **Message of missing pupil for few times in a row**
 * User Management - **Add or remove users**
 
-Moved from Iteration 1:
-* US9: Presence - **Management members can view presence**
-* US9: Presence - **Update attendance list**
+
 
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#screen-shots)
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter3:-Report-&-Management#screen-shots)
 
 ### Iteration quality
 #### Design

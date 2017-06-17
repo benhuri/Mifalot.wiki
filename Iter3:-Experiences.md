@@ -116,7 +116,7 @@ The goals achieved in this Iteration are:
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter3:-Report-&-Management#screen-shots)
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#screen-shots)
 
 ### Iteration quality
 #### Design

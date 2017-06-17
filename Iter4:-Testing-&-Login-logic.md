@@ -37,12 +37,12 @@
 
 
 ## Iteration Goals
-The 'Mifalot' project will be develop by few rounds. Iteration 3 would focus on messages.
-We would like to enable few things:
+The 'Mifalot' project will be develop by few rounds. Iteration 4 would focus on tests.
+We wanted to be sure that the app works well so we have made few tests:
 
-1. Let users talk in between in them in chat rooms
-2. Let users add new rooms so they can talk there on specific things.
-3. Let users delete irrelevant rooms.
+1. Manual tests to be sure the user experience is perfect.
+2. Checking code quality with a tool you can see on our main page.
+3. Changing DB to make sure that the DB works well
 
 * US1: Add experience - **Send messages ability**
 * US2: Remove experience - **Remove messages ability**
@@ -91,19 +91,14 @@ We would like to enable few things:
 
 ## Points Summary
 
-* Add messages button - 5 points
-* Add chat option - 10 points
-* Store messages data on DB - 15 points
-* Get messages from data - 15 points
-* Add option to add and delete chat rooms - 30 points
+* Manual tests - 15 points
+* Code quality - 10 points
+* DB tests - 10 points
  
-Total : 75 points
+Total : 35 points
 
 ## Meeting summary
-We had a telephonic meeting this time due to the upcoming global meeting that we have soon.
-Tomer was really satisfied from the app.
-He said that the messages look great and it's really easy to use.  
-We told him that the push massages aren't working 100% for cellphones but it's working great with any browser.
+Tomer wanted to arrange big meeting with Mifalot's management, so there we would get the reviews and we would be sure that every thing works well and as they wanted. 
 
 The goals achieved in this Iteration are:
 * US12: Presence Report - **Pupil's history of attendance table**

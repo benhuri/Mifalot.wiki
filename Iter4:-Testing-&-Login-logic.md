@@ -61,16 +61,16 @@ We wanted to be sure that the app works well so we have made few tests:
 ## Task Management
 
 
-#### links to [issues](https://github.com/benhuri/Mifalot/milestone/4) and [boards](https://github.com/benhuri/Mifalot/projects/1)
+#### links to [issues](https://github.com/benhuri/Mifalot/milestone/5) and [boards](https://github.com/benhuri/Mifalot/projects/1)
 #### Total Estimation
 2 Weeks.
 #### Screen shots
 
-* Project Management Board - Iter3 - Start:
+* Project Management Board - Iter4 - Start:
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_Before.jpg)
 
-* Project Management Board - Iter3 - Finish:
+* Project Management Board - Iter4 - Finish:
  
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_After.jpg)
 
@@ -110,7 +110,7 @@ The goals achieved in this Iteration are:
 
 ## Retrospective
 ### End of Iteration's Screen shot:
-As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#screen-shots)
+As mentioned before, the screen shot can be found [here.](https://github.com/benhuri/Mifalot/wiki/Iter4:-Testing-&-Login-logic#screen-shots)
 
 ### Iteration quality
 #### Design

@@ -8,7 +8,7 @@
 * [Task Management](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#task-management)
   * [issues and boards](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#links-to-issues-and-boards)
   * [Total Estimation](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#total-estimation)
-  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#screen-shots)
+  * [Screen shots](https://github.com/benhuri/Mifalot/wiki/Iter4:-Testing-&-Login-logic#screen-shots)
 
 * [Cards & Diagrams](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#crc-cards-and-class-diagrams)
 
@@ -69,11 +69,11 @@ We would like to enable few things:
 
 * Project Management Board - Iter3 - Start:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_Before.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter4_Before.jpg)
 
 * Project Management Board - Iter3 - Finish:
  
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter3_After.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/images/iter4_After.jpg)
 
 ## Documentation
 

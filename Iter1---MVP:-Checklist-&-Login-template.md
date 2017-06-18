@@ -174,6 +174,31 @@ We summarize all the changes and really did the most relevant one in the short t
 6. Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 7. Lower app performance as a result of operation updates - We still waiting to finish the app to see how we can deal with it, and if we need.       
 
+## Screen shots
+- Registration page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-registration.jpeg)
+
+- Login page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-login.jpeg)
+
+- Loading page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-loading.jpeg)
+
+- Home page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-home.jpeg)
+
+- Presence page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-presence.jpeg)
+
+- Attendance list page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-attendance%20list.jpeg)
+
 ## Next [Iter2: Report & Management](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management) Planning
 
 In the next iteration, the following functionality will be finished:

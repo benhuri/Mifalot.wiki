@@ -35,7 +35,7 @@
 
 * [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#risks-treatment)
 
-* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#screen-shots-1)
+* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#application-screen-shots)
 
 * [Planning Of Iteration 2](https://github.com/benhuri/Mifalot/wiki/Iter1---MVP:-Checklist-&-Login-template#next-iter2-report--management-planning)
 
@@ -185,7 +185,7 @@ We summarize all the changes and really did the most relevant one in the short t
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-login.jpeg)
 
-- Loading page:
+- Loading animation:
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter1/iter1-loading.jpeg)
 

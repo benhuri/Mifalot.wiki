@@ -35,6 +35,8 @@
 
 * [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#risks-treatment)
 
+* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter2%3A-Report-%26-Management/_edit#application-screen-shots)
+
 * [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#next-iter3-experiences-planning)
 
 ## Iteration Goals
@@ -43,7 +45,7 @@ The management members and the coaches should see the presence list after its be
 
 * US12: Presence Report - **Pupil's history of attendance table**
 * US11: Presence alert - **Message of missing pupil for few times in a row**
-* User Management - **Add or remove users**
+* Pupils Management - **Add or remove pupils**
 
 Moved from Iteration 1:
 * US9: Presence - **Management members can view presence**
@@ -166,6 +168,39 @@ We summarize all the changes and really did the most relevant one in the short t
 5. Unsatisfied client - We talked to Tomer every week to be sure he likes the app. Tomer was really impressed and we become really close so we felt open to talk about every needs in the app.
 6. Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 7. Lower app performance as a result of operation updates - We still waiting to finish the app to see how we can deal with it, and if we need.  
+
+## Application screen shots
+- Fills attendance list:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-sendPresence.jpg)
+
+- Reset attendance list:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-resetPresence.jpg)
+
+- Alert message
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-alert.jpeg)
+
+- Reports page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-reports.jpg)
+
+- Reports table:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-reportsTable.jpg)
+
+- Pupils management page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-pupilsManagement.jpg)
+
+- Add pupils:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-addPupills.jpg)
+
+- Remove pupils:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-deletePupils.jpg)
 
 ## Next [Iter3: Experiences](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences) Planning
 

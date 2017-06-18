@@ -46,7 +46,7 @@ This iteration focuses on the administrative organization and infrastructure wit
 * US9: Presence - **Management members can view presence**
 * US9: Presence - **Update attendance list**
 * US10: Presence Checking - **Add presence features** 
-* Personal information - **Page template**
+* ~~Personal information - **Page template**~~ => The customer changed his mind and this page is not needed
 * Experience (messages) - **Page template**
 * Home page - **Page template**
 

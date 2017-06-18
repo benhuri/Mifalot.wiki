@@ -208,7 +208,7 @@ In the next iteration, the following functionality will be finished:
 ### Iteration 2 - Report & Management:
 * US12: Presence Report - Pupil's history of attendance table
 * US11: Presence alert - Message of missing pupil for few times in a row
-* User Management - Add or remove users
+* Pupils Management - Add or remove pupils
 
 ### Moved from Iteration 1:
 * US9: Presence - Management members can view presence

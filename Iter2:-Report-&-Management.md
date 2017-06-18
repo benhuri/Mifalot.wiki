@@ -35,7 +35,7 @@
 
 * [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#risks-treatment)
 
-* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter2%3A-Report-%26-Management/_edit#application-screen-shots)
+* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#application-screen-shots)
 
 * [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter2:-Report-&-Management#next-iter3-experiences-planning)
 

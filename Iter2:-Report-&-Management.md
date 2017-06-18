@@ -200,7 +200,7 @@ We summarize all the changes and really did the most relevant one in the short t
 
 - Remove pupils:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-deletePupils.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-removePupils.jpg)
 
 ## Next [Iter3: Experiences](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences) Planning
 

@@ -143,11 +143,10 @@ We took a whole one week to work together on the app and the functionalities and
 
 ### Lecture implementation
 
-There few things we have learned at the lecture, for example:
-Lecture 5 - Evaluation and planning, we have talked on few things that assisted us in this iteration:
-Presenting main scenario that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.
-We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organize the main scenarios and realize them better.
-In addition, to realize the continuation of the activity and decide what are the actions that we are going to take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.
+The main lecture content we implemented this iteration is the how to work together from differnt computers and how to prevent problems. 
+
+During the course, we learned about configuration control and how to handle the code. Because we work as a group, each one of us update the code through his computer, and we had to learn to manage and prevent work related conflict issues.
+The things we have learned have helped us and we are properly managing our code in git.
 
 
 ## Process, Methods & Tools

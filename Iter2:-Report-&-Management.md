@@ -178,7 +178,7 @@ We summarize all the changes and really did the most relevant one in the short t
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-resetPresence.jpg)
 
-- Alert message
+- Alert message:
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter2/iter2-alert.jpeg)
 

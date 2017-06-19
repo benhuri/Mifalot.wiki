@@ -35,6 +35,8 @@
 
 * [Risks treatment](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#risks-treatment)
 
+* [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#application-screen-shots)
+
 * [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#next-iter3-experiences-planning)
 
 ## Iteration Goals
@@ -193,9 +195,9 @@ We have learned how to connect the database and how to work with this new enviro
 
 ![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-coach.jpg)
 
-- Confirm user management:
+- Confirm management:
 
-![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-userManagement.jpg)
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-management.jpg)
 
 - Block user:
 

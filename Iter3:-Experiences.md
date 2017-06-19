@@ -137,8 +137,9 @@ We checked that the database is really working by insert manually messages.
 All the written messages are going to the DB and we can pull them by easy functions. 
 
 #### Team Work
+The messages sections took us around 2 weekd and we should split again to 2 groups.<br/>
+One group was working on the design and the second on the functionality and DB.
 We took a whole one week to work together on the app and the functionalities and we found it really effective and productive.<br/>
-We helped each other, and we split to 2 groups, onr group on design and the second on connection to database with functions.
 
 ### Lecture implementation
 

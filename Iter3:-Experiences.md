@@ -107,6 +107,9 @@ We had a telephonic meeting this time due to the upcoming global meeting that we
 Tomer was really satisfied from the app.
 He said that the messages look great and it's really easy to use.  
 We told him that the push massages aren't working 100% for cellphones but it's working great with any browser.
+Tomer also asked for searching option on the message section, so we added it.
+Tomer was really satisfied about our changes and said he really appreciate it.
+At the end Tomer said he want to arrange a meeting with all the management members of Mifalot, and said we would book this meeting in the next iteration.   
 
 The goals achieved in this Iteration are:
 * US12: Presence Report - **Pupil's history of attendance table**
@@ -122,14 +125,16 @@ As mentioned before, the screen shot can be found [here.](https://github.com/ben
 
 ### Iteration quality
 #### Design
+The messages section is easy to use and looks great.<br/>
+The total structure is attractive and modernistic as we want. <br/>
 The interface is attractive and easy to use, as mentioned by the customer.<br/>
 The pages are responsively and fit either to a computer and to a smartphone.<br/>
 All the pages are done now at the design perspective.
  
 #### Database And Functionality
 We learned how to work with the database and now all the fake database was omitted, and we inserted the real database.<br/>
-We checked that the database is really working by insert manually teams and pupils.
-After we connected all database by functions - We are going to insert all the real teams and pupils to the database.
+We checked that the database is really working by insert manually messages.
+All the written messages are going to the DB and we can pull them by easy functions. 
 
 #### Team Work
 We took a whole one week to work together on the app and the functionalities and we found it really effective and productive.<br/>

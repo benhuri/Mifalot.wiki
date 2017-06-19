@@ -37,7 +37,7 @@
 
 * [Application screen shots](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#application-screen-shots)
 
-* [Planning Of Iteration 3](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#next-iter3-experiences-planning)
+* [Planning Of Iteration 4](https://github.com/benhuri/Mifalot/wiki/Iter3:-Experiences#next-iter4-testing--login-logic-planning)
 
 ## Iteration Goals
 The 'Mifalot' project will be develop by few rounds. Iteration 3 would focus on messages.

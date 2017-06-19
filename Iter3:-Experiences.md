@@ -151,9 +151,9 @@ The things we have learned have helped us and we are properly managing our code 
 
 ## Process, Methods & Tools
 
-We use what we have learned in the course:
-We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
-We have learned how to connect the database and how to work with this new environment and language.
+The main tool we got this iteration is how to manage a DB.
+We have learned how to write right methods to manage it, and how to prevent issues.
+The DB process was really great and we achieved our goal at the best way.
 
 ## Application screen shots
 - Messages page:

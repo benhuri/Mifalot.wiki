@@ -148,6 +148,58 @@ We use what we have learned in the course:
 We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code.
 We have learned how to connect the database and how to work with this new environment and language.
 
+## Application screen shots
+- Messages page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-messages.jpg)
+
+- Chat room:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-chat.jpg)
+
+- Create chat room:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-createChat.jpg)
+
+- Edit chat room name:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-editMessage.jpg)
+
+- Remove chat room:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-deleteMessage.jpg)
+
+- Admin home page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-homeAdmin.jpg)
+
+- User management page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-userManagement.jpg)
+
+- Block user page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-block.jpg)
+
+- Block user:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-blockUser.jpg)
+
+- User confirm page:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-userConfirm.jpg)
+
+- Confirm coach:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-coach.jpg)
+
+- Confirm user management:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-userManagement.jpg)
+
+- Block user:
+
+![](https://github.com/benhuri/Mifalot/blob/master/Docs/Iteration/Iter3/iter3-userConfirmBlock.jpg)
 
 ## Next [Iter4: Testing & Login logic](https://github.com/benhuri/Mifalot/wiki/Iter4:-Testing-&-Login-logic) Planning
 

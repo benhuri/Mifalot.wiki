@@ -46,19 +46,22 @@ We would like to enable few things:
 1. Let users talk in between in them in chat rooms
 2. Let users add new rooms so they can talk there on specific things.
 3. Let users delete irrelevant rooms.
+4. Add users management tool.
+5. Add an option to confirm or cancel users' requests.
 
 * US1: Add experience - **Send messages ability**
 * US2: Remove experience - **Remove messages ability**
 * US3: Update experience - **Update messages ability**
 * US4: Comment on experience - **Comment on messages ability**
 * US5: Read experience - **Read messages ability**
+* Users Management - **Confirm or cancel users' requests**
 
 ## Team Roles
 1. Scrum master - Dudi Hakakyan.
 2. Product owner - Ben Huri.
 3. Dev. Stakeholder - Kfir Cohen.
 4. Architecture designer - Matan Ankona.
-4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
+5. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
 
 
 ## Task Management
@@ -99,8 +102,9 @@ We would like to enable few things:
 * Store messages data on DB - 15 points
 * Get messages from data - 15 points
 * Add option to add and delete chat rooms - 30 points
+* Confirm/cancel users' requests - 20 points
  
-Total : 75 points
+Total : 95 points
 
 ## Meeting summary
 We had a telephonic meeting this time due to the upcoming global meeting that we have soon.
@@ -109,14 +113,16 @@ He said that the messages look great and it's really easy to use.
 We told him that the push massages aren't working 100% for cellphones but it's working great with any browser.
 Tomer also asked for searching option on the message section, so we added it.
 Tomer was really satisfied about our changes and said he really appreciate it.
-At the end Tomer said he want to arrange a meeting with all the management members of Mifalot, and said we would book this meeting in the next iteration.   
+At the end Tomer said he want to arrange a meeting with all the management members of Mifalot, and said we would book this meeting in the next iteration.
+We also changed the option of blocking user to confirm or cancel users' requests due to Tomer's request.   
 
 The goals achieved in this Iteration are:
-* US12: Presence Report - **Pupil's history of attendance table**
-* US11: Presence alert - **Message of missing pupil for few times in a row**
-* User Management - **Add or remove users**
-
-
+* US1: Add experience - **Send messages ability**
+* US2: Remove experience - **Remove messages ability**
+* US3: Update experience - **Update messages ability**
+* US4: Comment on experience - **Comment on messages ability**
+* US5: Read experience - **Read messages ability**
+* Users Management - **Confirm or cancel users' requests**
 
 
 ## Retrospective

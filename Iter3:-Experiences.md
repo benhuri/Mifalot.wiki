@@ -48,6 +48,7 @@ We would like to enable few things:
 3. Let users delete irrelevant rooms.
 4. Add users management tool.
 5. Add an option to confirm or cancel users' requests.
+6. Add "Forgot my password" option.
 
 * US1: Add experience - **Send messages ability**
 * US2: Remove experience - **Remove messages ability**
@@ -114,7 +115,8 @@ We told him that the push massages aren't working 100% for cellphones but it's w
 Tomer also asked for searching option on the message section, so we added it.
 Tomer was really satisfied about our changes and said he really appreciate it.
 At the end Tomer said he want to arrange a meeting with all the management members of Mifalot, and said we would book this meeting in the next iteration.
-We also changed the option of blocking user to confirm or cancel users' requests due to Tomer's request.   
+We also changed the option of blocking user to confirm or cancel users' requests due to Tomer's request.
+Tomer asked at the end of the meeting for an option of "Forgot my password", so we did it and we checked and saw it works great.   
 
 The goals achieved in this Iteration are:
 * US1: Add experience - **Send messages ability**
@@ -143,7 +145,7 @@ We checked that the database is really working by insert manually messages.
 All the written messages are going to the DB and we can pull them by easy functions. 
 
 #### Team Work
-The messages sections took us around 2 weekd and we should split again to 2 groups.<br/>
+The messages sections took us around 2 weeks and we should split again to 2 groups.<br/>
 One group was working on the design and the second on the functionality and DB.
 We took a whole one week to work together on the app and the functionalities and we found it really effective and productive.<br/>
 
